@@ -19,10 +19,10 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0d4a87">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap"></noscript>
-<link rel="stylesheet" href="../assets/style.css?v=73d4a16b">
+<link rel="stylesheet" href="../assets/style.css?v=7af89d89">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "株式会社DSK", "url": "https://rabbit03-03.github.io/fp-site/", "foundingDate": "2012-11", "founder": {"@type": "Person", "name": "五十嵐大輔", "jobTitle": "代表取締役"}, "address": {"@type": "PostalAddress", "postalCode": "104-0031", "addressRegion": "東京都", "addressLocality": "中央区", "streetAddress": "京橋2-7-8 2F", "addressCountry": "JP"}, "areaServed": "JP", "sameAs": ["https://www.dsk-real.co.jp/", "https://note.com/dsk_real_50"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "退職所得控除の計算と勤続年数のポイント", "description": "退職金にかかる税金は、勤続年数で決まる退職所得控除で大きく変わります。控除額の計算式と勤続年数別の早見表、1年未満の端数の切り上げ、障害者になったことによる100万円加算、役員等の勤続5年以下と短期退職手当等の扱い、令和8年分からの調整期間の変更、社長が勤続年数を通算できる場合を表で解説します。", "mainEntityOfPage": "https://rabbit03-03.github.io/fp-site/column/taishoku-shotoku-koujo.html", "author": {"@type": "Person", "name": "五十嵐 大輔", "jobTitle": "代表取締役・AFP", "url": "https://rabbit03-03.github.io/fp-site/profile.html"}, "publisher": {"@type": "Organization", "name": "株式会社DSK", "url": "https://rabbit03-03.github.io/fp-site/"}, "datePublished": "2026-10-05", "dateModified": "2026-10-05", "image": "https://rabbit03-03.github.io/fp-site/assets/og/column_taishoku-shotoku-koujo.png"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://rabbit03-03.github.io/fp-site/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://rabbit03-03.github.io/fp-site/column/"}, {"@type": "ListItem", "position": 3, "name": "退職所得控除の計算と勤続年数のポイント", "item": "https://rabbit03-03.github.io/fp-site/column/taishoku-shotoku-koujo.html"}]}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-X73G794F7J"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X73G794F7J');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$=".pdf"]');if(a)gtag('event','pdf_download',{file_name:a.getAttribute('href').split('/').pop(),page_path:location.pathname});var b=e.target.closest&&e.target.closest('a.btn');if(b){var w=b.closest('.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head');gtag('event','cta_click',{cta_place:w?w.className.split(' ')[0]:'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X73G794F7J"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X73G794F7J');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$=".pdf"]');if(a)gtag('event','pdf_download',{file_name:a.getAttribute('href').split('/').pop(),page_path:location.pathname});var d=e.target.closest&&e.target.closest('a[href$=".docx"]');if(d)gtag('event','template_download',{file_name:d.getAttribute('href').split('/').pop(),page_path:location.pathname});var l=e.target.closest&&e.target.closest('a[href*="line.me"]');if(l)gtag('event','line_click',{page_path:location.pathname});var b=e.target.closest&&e.target.closest('a.btn');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link');gtag('event','cta_click',{cta_place:w?(w.getAttribute('data-place')||w.className.split(' ')[0]):'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});</script>
 </head>
 <body>
 <header class="site-head"><div class="wrap">
@@ -51,9 +51,13 @@
       </ul>
     </div>
 
+    <div class="offer-cta" data-place="top"><p><b>勤続年数と金額を入れるだけで、手取りが分かります。</b>退職所得控除・2分の1課税・住民税まで自動で計算する無料ツールです。</p><a class="btn" href="../tool/taishokukin.html">手取りを計算する</a></div>
+
+
     <p>退職金は、ほかの所得より税金が軽くなるしくみがあります。その中心が「退職所得控除」です。</p>
     <p>控除の額は、勤続年数だけで決まります。社長の退職金を考えるときは、金額と同じくらい「何年勤めたことになるか」が大切です。</p>
 
+    <div class="guide-link"><p><b>役員退職金の全体の流れ</b>　準備・退任の時期・決議と議事録・税金・退任後まで、5つのステップで読む順番をまとめています。</p><a class="btn ghost" href="../column/yakuin-taishokukin-guide.html">全体の流れを見る</a></div>
     <nav class="toc" aria-label="目次">
       <strong>この記事で分かること</strong>
       <ol>
@@ -114,6 +118,7 @@
       </table>
     </div>
     <p>国税庁の例でも、勤続30年は1,500万円です。早見表の数字と一致します。</p>
+    <div class="offer-cta" data-place="mid-tool"><p><b>控除額が分かったら、次は手取り。</b>退職金の額と勤続年数を入れるだけで、所得税・住民税と手取りを自動で計算します。</p><a class="btn" href="../tool/taishokukin.html">手取りを計算する</a></div>
     <p><strong>計算例</strong>：勤続25年8か月で、退職金5,000万円の場合です。</p>
     <div class="table-scroll">
       <table class="ledger">
@@ -146,7 +151,7 @@
     <p>会社をつくって間もない社長が退職金を受け取るときは、特に注意が必要です。</p>
     <p class="note">役員等とは、取締役、執行役、会計参与、監査役、理事、監事、清算人や、これら以外で法人の経営に従事している一定の人などです。出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2732.htm" rel="noopener">国税庁 No.2732</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2735.htm" rel="noopener">国税庁 No.2735</a></p>
 
-    <div class="inline-cta">
+    <div class="inline-cta" data-place="mid">
       <p>社長の勤続年数と退職金の額から、手取りがいくらになるかを一緒に計算します。</p>
       <div class="btn-row"><a class="btn" href="../yoyaku.html">無料相談を予約する</a></div>
     </div>
@@ -185,7 +190,7 @@
     <p>退職金の額そのものは、会社の損金にできる適正額の範囲で決める必要があります。<a href="../column/yakuin-taishokukin-souba.html">役員退職金の相場と適正額の記事</a>と<a href="../column/yakuin-taishokukin-kitei.html">役員退職金規程の記事</a>もあわせてご覧ください。</p>
     <p class="note">出典：<a href="https://www.nta.go.jp/publication/pamph/gensen/0021009-037_03.pdf" rel="noopener">国税庁 特定役員退職手当等に係る質疑応答事例</a>、<a href="https://www.nta.go.jp/publication/pamph/gensen/aramashi2022/pdf/05.pdf" rel="noopener">国税庁 源泉徴収のあらまし「退職所得の源泉徴収事務」</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5203.htm" rel="noopener">国税庁 No.5203</a></p>
 
-    <div class="inline-cta">
+    <div class="inline-cta" data-place="end">
       <p>利益と在任年数から、社長の退職金をいくら・どう準備できるか一緒に試算します。オンラインで60分、初回は無料です。全国どこからでもご利用いただけます。</p>
       <div class="btn-row"><a class="btn" href="../yoyaku.html">無料相談を予約する</a><a class="btn ghost" href="../tool/taishokukin.html">退職金の手取りを計算する</a></div>
     </div>
@@ -200,10 +205,10 @@
 
     <div class="line-cta"><div><b>いきなり相談は、まだ早いかなという方へ</b><p>LINEで友だち追加だけでもOKです。気になったことをLINEで気軽に質問できます。</p><p class="trust-line">強引な勧誘はしません ・ 全国オンライン対応 ・ 初回60分無料</p></div><a class="btn line" href="https://line.me/R/ti/p/@934yeqps" rel="noopener">LINEで友だち追加</a></div>
 
-    <section class="related"><h2>あわせて読みたい</h2><ul class="col-list"><li><a href="../column/yakuin-housyu-zero.html"><span class="t">役員報酬をゼロにすると何が起きる？先に確かめること</span><span class="cat">社長の退職金</span></a></li>
-<li><a href="../column/shomen-ketsugi-taishokukin.html"><span class="t">役員退職金を書面決議で決める方法</span><span class="cat">社長の退職金</span></a></li>
-<li><a href="../column/taishoku-shotoku-shinkokusho.html"><span class="t">退職所得の受給に関する申告書：出す・出さないの違いと書き方</span><span class="cat">社長の退職金</span></a></li>
-<li><a href="../column/kenmu-yakuin.html"><span class="t">使用人兼務役員（取締役営業部長など）の条件と扱い</span><span class="cat">社長の退職金</span></a></li></ul><p class="note"><a href="../column/index.html#shacho">「社長の退職金」の記事をすべて見る</a></p></section>
+    <section class="related"><h2>あわせて読みたい</h2><ul class="col-list"><li><a href="../column/yakuin-taishokukin-shiharai-tetsuzuki.html"><span class="t">役員退職金を払ったあとの手続きと期限一覧</span><span class="cat">社長の退職金</span></a></li>
+<li><a href="../column/yakuin-taishokukin-kadai.html"><span class="t">役員退職金が過大と否認されるとき：判断基準と備え方</span><span class="cat">社長の退職金</span></a></li>
+<li><a href="../column/yakuin-taishokukin-guide.html"><span class="t">役員退職金ガイド：準備から退任後までの全体の流れ</span><span class="cat">社長の退職金</span></a></li>
+<li><a href="../column/hitori-kazoku-kaisha-taishokukin-ketsugi.html"><span class="t">一人社長・家族会社の役員退職金の決め方と議事録</span><span class="cat">社長の退職金</span></a></li></ul><p class="note"><a href="../column/index.html#shacho">「社長の退職金」の記事をすべて見る</a></p></section>
 <div class="dl-banner"><img src="../assets/img/checksheet-cover.jpg" alt="" width="84" height="119" loading="lazy"><div><p><b>【無料PDF】社長のお金 見直しチェックシート</b><br>21の質問で退職金・保険・相続を点検。登録不要です。</p><a class="btn" href="../tool/checksheet.html">無料でダウンロード</a></div></div>
     <aside class="author">
       <img class="rep-photo small" src="../assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">

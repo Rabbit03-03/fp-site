@@ -26,6 +26,11 @@ LINE_CTA = ('<div class="line-cta"><div><b>いきなり相談は、まだ早い�
             '<p class="trust-line">強引な勧誘はしません ・ 全国オンライン対応 ・ 初回60分無料</p></div>'
             f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで友だち追加</a></div>')
 
+GUIDE_REL = "column/yakuin-taishokukin-guide.html"
+GUIDE_LINK = ('<div class="guide-link"><p><b>役員退職金の全体の流れ</b>　準備・退任の時期・決議と議事録・税金・退任後まで、'
+              '5つのステップで読む順番をまとめています。</p>'
+              '<a class="btn ghost" href="{{root}}column/yakuin-taishokukin-guide.html">全体の流れを見る</a></div>')
+
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          # 表示を止めないよう、フォントは後から読み込む（届くまでは端末の標準フォントで表示）。500は400に寄せて1種類減らす
@@ -218,7 +223,10 @@ def render(rel, meta, body, bare, og=None):
         cat = re.search(r"コラム ／ ([^<]+)</p>", body)
         if cat:
             t = theme_of(cat.group(1).strip())
-            body = re.sub(r'(<div class="inline-cta">\s*<p>)(?:読んで気になったことは、)?オンラインで60分、無料でご相談いただけます。[^<]*(</p>)',
+            # 社長の退職金の記事には、全体の流れ（ガイド）への案内を目次の前に入れる
+            if t[0] == "shacho" and rel != GUIDE_REL and '<nav class="toc"' in body:
+                body = body.replace('<nav class="toc"', GUIDE_LINK + '\n    <nav class="toc"', 1)
+            body = re.sub(r'(<div class="inline-cta"[^>]*>\s*<p>)(?:読んで気になったことは、)?オンラインで60分、無料でご相談いただけます。[^<]*(</p>)',
                           lambda m: m.group(1) + CTA_TEXT[t[0]] + "オンラインで60分、初回は無料です。全国どこからでもご利用いただけます。" + m.group(2), body)
             body = body.replace(f"／ コラム ／ {cat.group(1)}</p>",
                                 f'／ <a href="{{{{root}}}}column/index.html">コラム</a> ／ <a href="{{{{root}}}}column/index.html#{t[0]}">{cat.group(1)}</a></p>', 1)
@@ -297,9 +305,18 @@ def render(rel, meta, body, bare, og=None):
                  f"gtag('js',new Date());gtag('config','{GA_ID}');"
                  "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$=\".pdf\"]');"
                  "if(a)gtag('event','pdf_download',{file_name:a.getAttribute('href').split('/').pop(),page_path:location.pathname});"
+                 # ひな形（Word）のダウンロード
+                 "var d=e.target.closest&&e.target.closest('a[href$=\".docx\"]');"
+                 "if(d)gtag('event','template_download',{file_name:d.getAttribute('href').split('/').pop(),page_path:location.pathname});"
+                 # LINE友だち追加のクリック
+                 "var l=e.target.closest&&e.target.closest('a[href*=\"line.me\"]');"
+                 "if(l)gtag('event','line_click',{page_path:location.pathname});"
                  # ボタンのクリックを場所ごとに記録（GAの「イベント」→ cta_click で、cta_place 別に見られる）
-                 "var b=e.target.closest&&e.target.closest('a.btn');if(b){var w=b.closest('.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head');"
-                 "gtag('event','cta_click',{cta_place:w?w.className.split(' ')[0]:'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});</script>")
+                 # data-place があれば、それを場所の名前にする（記事の上・中・下を分けて見るため）
+                 "var b=e.target.closest&&e.target.closest('a.btn');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link');"
+                 "gtag('event','cta_click',{cta_place:w?(w.getAttribute('data-place')||w.className.split(' ')[0]):'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});"
+                 # 予約・セミナーの送信完了（generate_lead）は、GA4の管理画面で thanks.html の表示から自動で作る設定にしている
+                 + "</script>")
     inner = HEADER.format(root=root) + "\n" + body + FOOTER.format(root=root)
     if bare:
         head = head.replace(f'<title>{meta["title"]}</title>', "<title>社長向けFPサイト</title>", 1)

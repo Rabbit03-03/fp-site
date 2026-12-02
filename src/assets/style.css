@@ -499,3 +499,24 @@ br.sp { display: none; }
 .short-video { margin: 24px auto; max-width: 300px; text-align: center; }
 .short-video video { width: 100%; aspect-ratio: 9 / 16; border-radius: 14px; background: #0b2545; display: block; }
 .short-video figcaption { font-size: 13px; color: #5b6b7f; margin-top: 8px; line-height: 1.5; }
+
+/* 記事冒頭の小さな案内（結論の直後に置く。押しつけない控えめなデザイン） */
+.offer-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; border-left: 5px solid var(--accent); background: #fff8f3; border-radius: 10px; padding: 16px 18px; margin: 22px 0; }
+.offer-cta p { margin: 0; font-size: .98rem; flex: 1 1 280px; }
+.offer-cta .btn { white-space: nowrap; padding: 10px 20px; font-size: .95rem; }
+
+/* 役員退職金ガイドへの案内（社長の退職金の記事に自動で入る） */
+.guide-link { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; background: #eef4fb; border: 1px solid #c9daee; border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+.guide-link p { margin: 0; font-size: .95rem; flex: 1 1 280px; }
+.guide-link .btn { white-space: nowrap; padding: 8px 18px; font-size: .92rem; }
+
+/* ガイドのステップ */
+.guide-step { border: 1px solid #d8e2ee; border-radius: 12px; padding: 18px 20px; margin: 18px 0; }
+.guide-step h3 { margin-top: 0; }
+.guide-step .num { display: inline-block; background: #0d4a87; color: #fff; border-radius: 999px; padding: 2px 12px; font-size: .85rem; margin-right: 8px; vertical-align: middle; }
+.guide-step ul { margin: 8px 0 0; }
+
+/* 相談ページ：誰が対応するか */
+.who { display: flex; gap: 18px; align-items: center; background: #f5f8fc; border-radius: 12px; padding: 18px 20px; }
+.who img { border-radius: 50%; flex: none; }
+.who p { margin: 2px 0; }
