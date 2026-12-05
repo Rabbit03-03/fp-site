@@ -23,7 +23,7 @@ DL_BANNER = ('<div class="dl-banner"><img src="{{root}}assets/img/checksheet-cov
              '<a class="btn" href="{{root}}tool/checksheet.html">無料でダウンロード</a></div></div>')
 LINE_CTA = ('<div class="line-cta"><div><b>いきなり相談は、まだ早いかなという方へ</b>'
             '<p>LINEで友だち追加だけでもOKです。気になったことをLINEで気軽に質問できます。</p>'
-            '<p class="trust-line">強引な勧誘はしません ・ 全国オンライン対応 ・ 初回60分無料</p></div>'
+            '<p class="trust-line">強引な勧誘はしません ・ 全国オンライン対応 ・ 初回30分無料</p></div>'
             f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで友だち追加</a></div>')
 
 GUIDE_REL = "column/yakuin-taishokukin-guide.html"
@@ -226,8 +226,8 @@ def render(rel, meta, body, bare, og=None):
             # 社長の退職金の記事には、全体の流れ（ガイド）への案内を目次の前に入れる
             if t[0] == "shacho" and rel != GUIDE_REL and '<nav class="toc"' in body:
                 body = body.replace('<nav class="toc"', GUIDE_LINK + '\n    <nav class="toc"', 1)
-            body = re.sub(r'(<div class="inline-cta"[^>]*>\s*<p>)(?:読んで気になったことは、)?オンラインで60分、無料でご相談いただけます。[^<]*(</p>)',
-                          lambda m: m.group(1) + CTA_TEXT[t[0]] + "オンラインで60分、初回は無料です。全国どこからでもご利用いただけます。" + m.group(2), body)
+            body = re.sub(r'(<div class="inline-cta"[^>]*>\s*<p>)(?:読んで気になったことは、)?オンラインで30分、無料でご相談いただけます。[^<]*(</p>)',
+                          lambda m: m.group(1) + CTA_TEXT[t[0]] + "オンラインで30分、初回は無料です。全国どこからでもご利用いただけます。" + m.group(2), body)
             body = body.replace(f"／ コラム ／ {cat.group(1)}</p>",
                                 f'／ <a href="{{{{root}}}}column/index.html">コラム</a> ／ <a href="{{{{root}}}}column/index.html#{t[0]}">{cat.group(1)}</a></p>', 1)
     if meta.get("updated") and '<time datetime="' in body:
