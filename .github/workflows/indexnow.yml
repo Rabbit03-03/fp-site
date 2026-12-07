@@ -1,0 +1,35 @@
+# docs/ のページが更新されたら、IndexNow（Bing など）に変わったURLを知らせる
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**/*.html']
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Send changed URLs to IndexNow
+        env:
+          KEY: 7c5813c33442493bb388c9ab8fbed8a5
+          SITE: https://rabbit03-03.github.io/fp-site/
+        run: |
+          git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'docs/*.html' 'docs/**/*.html' \
+            | grep -v -E 'thanks\.html|404\.html|google[0-9a-f]+\.html' \
+            | sed -e 's#^docs/##' -e 's#index\.html$##' -e "s#^#${SITE}#" > urls.txt || true
+          echo "$(wc -l < urls.txt) urls"; head -20 urls.txt
+          [ -s urls.txt ] || exit 0
+          python3 - <<'PY'
+          import json, os, urllib.request
+          urls = [u.strip() for u in open("urls.txt") if u.strip()][:10000]
+          body = {"host": "rabbit03-03.github.io", "key": os.environ["KEY"],
+                  "keyLocation": os.environ["SITE"] + os.environ["KEY"] + ".txt", "urlList": urls}
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(body).encode(),
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req) as r:
+              print("IndexNow:", r.status)
+          PY

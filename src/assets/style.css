@@ -520,3 +520,12 @@ br.sp { display: none; }
 .who { display: flex; gap: 18px; align-items: center; background: #f5f8fc; border-radius: 12px; padding: 18px 20px; }
 .who img { border-radius: 50%; flex: none; }
 .who p { margin: 2px 0; }
+/* 議事録・届出などの記載例 */
+.doc-sample { background: #fff; border: 1px solid var(--rule); border-left: 4px solid var(--primary); border-radius: 8px; padding: 16px 20px; margin: 16px 0; font-family: "Yu Mincho", "Hiragino Mincho ProN", serif; line-height: 1.9; }
+.doc-sample p { margin: 0 0 6px; }
+.doc-sample .t { text-align: center; font-weight: 700; margin-bottom: 10px; }
+.doc-sample .r { text-align: right; }
+/* 社長への共有ボックス */
+.share-box { background: #f3f7fb; border: 1px solid #c9d8e8; border-radius: 10px; padding: 16px 20px; margin: 28px 0; }
+.share-box p { margin: 0 0 8px; }
+.share-box .btn-row { margin-top: 8px; }

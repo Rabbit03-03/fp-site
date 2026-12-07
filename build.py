@@ -8,6 +8,7 @@ import pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).parent
 SRC = ROOT / "src"
 SITE_URL = "https://rabbit03-03.github.io/fp-site/"  # 独自ドメインが決まったら差し替え
+INDEXNOW_KEY = "7c5813c33442493bb388c9ab8fbed8a5"  # Bing などへ更新を知らせる IndexNow の鍵（docs/ 直下に同名の .txt を置く）
 # 予約フォームの送信先メール（FormSubmit.co 経由）。初回送信時に確認メールが届くので承認する。
 FORM_TO = "50dskreal@gmail.com"
 # Web3Forms のアクセスキー（公開してよいキー）。入っていれば FormSubmit の代わりに使う。
@@ -205,9 +206,20 @@ def related_html(rel, body):
     if not me:
         return ""
     t = theme_of(me["cat"])
-    same = [i for i in items if i is not me and theme_of(i["cat"]) is t]
-    other = [i for i in items if i is not me and theme_of(i["cat"]) is not t]
-    picks = (same + other)[:4]
+
+    # タイトルの文字の並び（2文字ずつ）が多く重なる記事ほど近い話題とみなし、上から並べる
+    def grams(s):
+        s = re.sub(r"[｜|：:、。・（）()「」\s]|株式会社DSK", "", s)
+        return {s[k:k + 2] for k in range(len(s) - 1)}
+    mine = grams(me["title"])
+    linked = set(re.findall(r'\{\{root\}\}(column/[a-z0-9-]+\.html)', body))
+
+    def score(i):
+        return len(mine & grams(i["title"])) - (3 if i["href"] in linked else 0)
+    same = sorted((i for i in items if i is not me and theme_of(i["cat"]) is t), key=score, reverse=True)
+    other = sorted((i for i in items if i is not me and theme_of(i["cat"]) is not t), key=score, reverse=True)
+    picks = same[:5] + [o for o in other[:1] if score(o) >= 7]
+    picks += same[5:6 - len(picks) + 5][:6 - len(picks)]
     tools = "".join(f'<li><a href="{{{{root}}}}{h}"><span class="t">{n}</span><span class="cat">無料ツール</span></a></li>' for h, n in t[4] if h not in body)
     return (f'<section class="related"><h2>あわせて読みたい</h2><ul class="col-list">{column_list_html(picks)}{tools}</ul>'
             f'<p class="note"><a href="{{{{root}}}}column/index.html#{t[0]}">「{t[1]}」の記事をすべて見る</a></p></section>\n')
@@ -228,6 +240,18 @@ def render(rel, meta, body, bare, og=None):
                 body = body.replace('<nav class="toc"', GUIDE_LINK + '\n    <nav class="toc"', 1)
             body = re.sub(r'(<div class="inline-cta"[^>]*>\s*<p>)(?:読んで気になったことは、)?オンラインで30分、無料でご相談いただけます。[^<]*(</p>)',
                           lambda m: m.group(1) + CTA_TEXT[t[0]] + "オンラインで30分、初回は無料です。全国どこからでもご利用いただけます。" + m.group(2), body)
+            # 担当者が読んで社長に渡せるように、記事の最後に「社長に共有する」箱を入れる
+            from urllib.parse import quote
+            title = meta.get("title", "").split("｜")[0]
+            mail = ("mailto:?subject=" + quote(f"【共有】{title}") + "&body="
+                    + quote(f"社長\n\n参考になりそうな記事がありましたので共有します。\n\n{title}\n{SITE_URL}{rel}\n"))
+            pdf = ('<a class="btn" href="{{root}}assets/dl/shacho-houkoku-taishokukin.pdf" download>報告用まとめ（PDF・1枚）</a>'
+                   if t[0] == "shacho" else "")
+            share = ('<div class="share-box" data-place="share"><p><b>この記事を社長に共有する</b></p>'
+                     '<p class="note">社長の退職金は、決めるのが社長、調べるのは経理・総務の方、ということがよくあります。'
+                     + ('社長に渡しやすいA4・1枚の確認シートも用意しました。' if pdf else '')
+                     + f'</p><div class="btn-row">{pdf}<a class="btn ghost" href="{mail}">メールで記事を送る</a></div></div>\n    ')
+            body = body.replace('<section class="related">', share + '<section class="related">', 1)
             body = body.replace(f"／ コラム ／ {cat.group(1)}</p>",
                                 f'／ <a href="{{{{root}}}}column/index.html">コラム</a> ／ <a href="{{{{root}}}}column/index.html#{t[0]}">{cat.group(1)}</a></p>', 1)
     if meta.get("updated") and '<time datetime="' in body:
@@ -348,6 +372,7 @@ def main():
         pages.append((rel, date))
     if not preview:
         (out / ".nojekyll").write_text("")
+        (out / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
         (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n")
         urls = "".join(f"  <url><loc>{SITE_URL}{r.replace('index.html', '')}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n"
                        for r, d in pages if not r.endswith('thanks.html') and r != "404.html")
