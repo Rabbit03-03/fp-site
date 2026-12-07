@@ -8,6 +8,7 @@ import pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).parent
 SRC = ROOT / "src"
 SITE_URL = "https://rabbit03-03.github.io/fp-site/"  # 独自ドメインが決まったら差し替え
+CLARITY_ID = "zp8j9tltrl"  # Microsoft Clarity のプロジェクトID
 INDEXNOW_KEY = "7c5813c33442493bb388c9ab8fbed8a5"  # Bing などへ更新を知らせる IndexNow の鍵（docs/ 直下に同名の .txt を置く）
 # 予約フォームの送信先メール（FormSubmit.co 経由）。初回送信時に確認メールが届くので承認する。
 FORM_TO = "50dskreal@gmail.com"
@@ -54,6 +55,7 @@ FOOTER = """<footer class="site-foot"><div class="wrap">
   <p><b>株式会社DSK</b>　〒104-0031 東京都中央区京橋2-7-8 2F　全国オンライン対応／福岡は毎月1回対面</p>
   <p class="foot-links"><a href="{root}company.html">会社概要</a><a href="{root}houjin.html#faq">よくあるご質問</a><a href="{root}yougo.html">用語集</a><a href="https://www.dsk-real.co.jp/blank-8" rel="noopener">個人情報保護方針</a><a href="{root}seminar.html">無料セミナー</a><a href="https://line.me/R/ti/p/@934yeqps" rel="noopener">LINE公式アカウント</a><a href="https://note.com/dsk_real_50" rel="noopener">note</a><a href="https://www.dsk-real.co.jp/" rel="noopener">個人のお客様向けサイト</a></p>
   <p>当サイトの情報は一般的な内容です。個別の税務判断は税理士にご確認ください。</p>
+  <p class="note">当サイトでは、サイト改善のためにGoogle アナリティクスとMicrosoft Clarityを使い、Cookie等で閲覧の状況（クリックやスクロールなど）を記録しています。入力欄の内容は記録しません。詳しくは<a href="https://clarity.microsoft.com/terms" rel="noopener">Microsoft Clarityの利用規約</a>・<a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoftのプライバシーに関する声明</a>をご覧ください。</p>
   <p>&copy; 2026 株式会社DSK</p>
 </div></footer>
 <div class="mobile-bar"><a class="btn" href="{root}yoyaku.html">無料相談を予約</a></div>"""
@@ -323,6 +325,11 @@ def render(rel, meta, body, bare, og=None):
         bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             dict({"@type": "ListItem", "position": i + 1, "name": n}, **({"item": u} if u else {})) for i, (n, u) in enumerate(crumbs)]}
         head += "\n" + "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (art, bc))
+    if CLARITY_ID and not bare:
+        # Microsoft Clarity（読まれ方の録画・ヒートマップ。入力欄は既定で記録しない）
+        head += ('\n<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};'
+                 't=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;'
+                 'y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","' + CLARITY_ID + '");</script>')
     if GA_ID and not bare:
         head += (f'\n<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>'
                  "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
