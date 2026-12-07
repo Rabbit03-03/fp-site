@@ -16,7 +16,7 @@ jobs:
       - name: Send changed URLs to IndexNow
         env:
           KEY: 7c5813c33442493bb388c9ab8fbed8a5
-          SITE: https://rabbit03-03.github.io/fp-site/
+          SITE: https://shacho.dsk-real.co.jp/
         run: |
           git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'docs/*.html' 'docs/**/*.html' \
             | grep -v -E 'thanks\.html|404\.html|google[0-9a-f]+\.html' \
@@ -26,7 +26,7 @@ jobs:
           python3 - <<'PY'
           import json, os, urllib.request
           urls = [u.strip() for u in open("urls.txt") if u.strip()][:10000]
-          body = {"host": "rabbit03-03.github.io", "key": os.environ["KEY"],
+          body = {"host": "shacho.dsk-real.co.jp", "key": os.environ["KEY"],
                   "keyLocation": os.environ["SITE"] + os.environ["KEY"] + ".txt", "urlList": urls}
           req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(body).encode(),
                                        headers={"Content-Type": "application/json; charset=utf-8"})

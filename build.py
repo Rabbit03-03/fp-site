@@ -7,7 +7,7 @@ import pathlib, re, shutil, sys
 
 ROOT = pathlib.Path(__file__).parent
 SRC = ROOT / "src"
-SITE_URL = "https://rabbit03-03.github.io/fp-site/"  # 独自ドメインが決まったら差し替え
+SITE_URL = "https://shacho.dsk-real.co.jp/"  # 2026-12-07 に独自ドメインへ移行（旧 https://rabbit03-03.github.io/fp-site/ は自動で転送）
 CLARITY_ID = "zp8j9tltrl"  # Microsoft Clarity のプロジェクトID
 INDEXNOW_KEY = "7c5813c33442493bb388c9ab8fbed8a5"  # Bing などへ更新を知らせる IndexNow の鍵（docs/ 直下に同名の .txt を置く）
 # 予約フォームの送信先メール（FormSubmit.co 経由）。初回送信時に確認メールが届くので承認する。
@@ -379,6 +379,7 @@ def main():
         pages.append((rel, date))
     if not preview:
         (out / ".nojekyll").write_text("")
+        (out / "CNAME").write_text("shacho.dsk-real.co.jp\n")  # GitHub Pages の独自ドメイン
         (out / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
         (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n")
         urls = "".join(f"  <url><loc>{SITE_URL}{r.replace('index.html', '')}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n"
