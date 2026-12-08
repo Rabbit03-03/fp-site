@@ -58,7 +58,7 @@ FOOTER = """<footer class="site-foot"><div class="wrap">
   <p class="note">当サイトでは、サイト改善のためにGoogle アナリティクスとMicrosoft Clarityを使い、Cookie等で閲覧の状況（クリックやスクロールなど）を記録しています。入力欄の内容は記録しません。詳しくは<a href="https://clarity.microsoft.com/terms" rel="noopener">Microsoft Clarityの利用規約</a>・<a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoftのプライバシーに関する声明</a>をご覧ください。</p>
   <p>&copy; 2026 株式会社DSK</p>
 </div></footer>
-<div class="mobile-bar"><a class="btn" href="{root}yoyaku.html">無料相談を予約</a></div>"""
+<div class="mobile-bar"><a class="btn ghost tel" href="tel:0120826109">電話</a><a class="btn" href="{root}yoyaku.html">無料相談を予約</a></div>"""
 
 
 ICONS = {
@@ -294,7 +294,7 @@ def render(rel, meta, body, bare, og=None):
     url = SITE_URL + rel.replace("index.html", "")
     head = (f'<title>{meta["title"]}</title>\n'
             f'<meta name="description" content="{meta["description"]}">\n'
-            + ('<meta name="robots" content="noindex">\n' if rel.endswith("thanks.html") or rel == "404.html" else "")
+            + ('<meta name="robots" content="noindex">\n' if rel.endswith("thanks.html") or rel == "404.html" or rel.startswith("shoukai") else "")
             + f'<link rel="canonical" href="{url}">\n'
             f'<meta property="og:title" content="{meta["title"]}">\n'
             f'<meta property="og:description" content="{meta["description"]}">\n'
@@ -383,7 +383,7 @@ def main():
         (out / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
         (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n")
         urls = "".join(f"  <url><loc>{SITE_URL}{r.replace('index.html', '')}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n"
-                       for r, d in pages if not r.endswith('thanks.html') and r != "404.html")
+                       for r, d in pages if not r.endswith('thanks.html') and r != "404.html" and not r.startswith("shoukai"))
         (out / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + urls + "</urlset>\n")
