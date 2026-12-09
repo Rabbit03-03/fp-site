@@ -539,3 +539,11 @@ br.sp { display: none; }
 details.opt { margin: 12px 0 18px; border: 1px solid var(--rule); border-radius: 10px; padding: 10px 14px; }
 details.opt summary { cursor: pointer; font-weight: 700; color: var(--accent, #1d4f91); }
 .mobile-bar .btn.tel { flex: 0 0 auto; }
+
+/* 12/9テスト：ダウンロード直後の案内 */
+.after-dl { position: fixed; left: 50%; transform: translateX(-50%); bottom: 18px; z-index: 40; width: min(560px, calc(100% - 24px)); background: #fff; border: 2px solid var(--accent, #1d4f91); border-radius: 14px; padding: 16px 18px 14px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.after-dl[hidden] { display: none; }
+.after-dl p { margin: 0 28px 10px 0; }
+.after-dl .btn-row { margin: 0; }
+.after-dl-x { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 1.4rem; line-height: 1; cursor: pointer; color: #555; }
+@media (max-width: 760px) { .after-dl { bottom: 84px; } }

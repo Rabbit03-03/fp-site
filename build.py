@@ -348,7 +348,17 @@ def render(rel, meta, body, bare, og=None):
                  "gtag('event','cta_click',{cta_place:w?(w.getAttribute('data-place')||w.className.split(' ')[0]):'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});"
                  # 予約・セミナーの送信完了（generate_lead）は、GA4の管理画面で thanks.html の表示から自動で作る設定にしている
                  + "</script>")
-    inner = HEADER.format(root=root) + "\n" + body + FOOTER.format(root=root)
+    # 12/9テスト：ひな形・PDFをダウンロードした直後に「次の一歩」の案内を画面下に出す（data-place="after-dl"）
+    after_dl = ('<div class="after-dl" data-place="after-dl" hidden role="dialog" aria-label="次のご案内">'
+                '<button type="button" class="after-dl-x" aria-label="閉じる">×</button>'
+                '<p><b>ダウンロードありがとうございます。</b>金額の決め方や書き方で迷ったら、代表の五十嵐が無料でお答えします。</p>'
+                f'<div class="btn-row"><a class="btn" href="{root}yoyaku.html">無料診断30分を予約</a>'
+                '<a class="btn ghost" href="https://line.me/R/ti/p/@934yeqps" rel="noopener">LINEで質問する</a></div></div>'
+                '<script>(function(){var p=document.querySelector(".after-dl");if(!p)return;'
+                'document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(\'a[href$=".docx"],a[href$=".pdf"]\');'
+                'if(a&&a.getAttribute("href").indexOf("assets/dl/")>=0){setTimeout(function(){p.hidden=false;},1200);}'
+                'if(e.target.closest&&e.target.closest(".after-dl-x"))p.hidden=true;});})();</script>')
+    inner = HEADER.format(root=root) + "\n" + body + FOOTER.format(root=root) + after_dl
     if bare:
         head = head.replace(f'<title>{meta["title"]}</title>', "<title>社長向けFPサイト</title>", 1)
         return head + "\n" + inner
