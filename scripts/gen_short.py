@@ -25,7 +25,7 @@ import argparse, array, html, json, os, pathlib, re, shutil, subprocess, sys, te
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 VS = ROOT / "video-src"
 SR = 48000
-SITE = "https://rabbit03-03.github.io/fp-site/"
+SITE = "https://shacho.dsk-real.co.jp/"
 DIC = "/var/lib/mecab/dic/open-jtalk/naist-jdic"
 PROFILE_SAY = {"self": None, "female": "独立系FP、いがらしだいすけがご相談をお受けします。じゅうにもんの無料診断で、あなたの備えをチェックできます。"}
 CTA_SAY = "初回のオンライン相談は無料です。プロフィールのリンクから、ご予約ください。"

@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gen_hayami import retire_net, souzoku
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://rabbit03-03.github.io/fp-site/"
+SITE = "https://shacho.dsk-real.co.jp/"
 LINE = "https://line.me/R/ti/p/@934yeqps"
 FONT = "/usr/share/fonts/opentype/ipafont-gothic/ipag.ttf"
 

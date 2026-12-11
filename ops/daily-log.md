@@ -56,3 +56,5 @@
 - テスト（12/12実施予定）：予約ページで、フォームを安心ポイントのすぐ下（1画面目）に上げる。見る数字：予約ページの滞在と thanks.html 到達
 - 追加（12/11 10時・五十嵐さん「LINEの誘導をもっと積極的に」）：スマホ下のバーに「LINEで質問」ボタン（電話／LINE／無料相談の3つ）、全コラムの2つ目の見出しの前にLINEの案内（data-place="line-mid"）。見る数字：line_click（これまで週0件）
 - 追加（12/11 17時・五十嵐さん「QRを出して」）：PCではLINE案内（記事末の line-cta・記事中の line-mid）の横にQRコード（/assets/img/line-qr.svg）を表示。スマホ・タブレットでは非表示。計測メモ：12/10までの line_click 0件は計測の不具合ではなく実際に0件（GA4拡張計測の外部リンクclickでも line.me は0件）。QRの読み取りはGA4では数えられないので、LINE公式の友だち数の増え方で見る。
+- 追加（12/11 18時・集客G2/G4）：議事録の記事（/column/yakuin-taishokukin-gijiroku.html）に「C 社長が在任中に亡くなった場合（死亡退職金）」の文例と生前・死亡の比較表、FAQ2問（死亡退職金の源泉徴収、決議年度と支払年度）を追加し、更新日を12/11に。新記事「役員報酬を期中に減額するときの議事録の記載例」（/column/yakuin-housyu-gengaku-gijiroku.html）を公開し、役員報酬の議事録の記事からリンク。見る数字：議事録の記事の滞在と cta_click、新記事のBing・Google流入
+- 修正（12/11）：scripts/gen_pdf.py・gen_short.py・gen_yougo.py の旧URL（rabbit03-03.github.io/fp-site）を新ドメインに。チェックシートPDF（assets/dl/shacho-checksheet.pdf）は次に作り直すときに反映。LINE特典の「準備ロードマップ」PDFも旧URLのまま（転送はされる）

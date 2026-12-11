@@ -2,7 +2,7 @@
 import json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE_URL = "https://rabbit03-03.github.io/fp-site/"
+SITE_URL = "https://shacho.dsk-real.co.jp/"
 
 # (グループID, グループ名, [(用語, よみ, 説明, くわしい記事)])
 TERMS = [
