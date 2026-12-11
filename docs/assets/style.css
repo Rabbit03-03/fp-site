@@ -554,3 +554,11 @@ details.opt summary { cursor: pointer; font-weight: 700; color: var(--accent, #1
 .line-mid .btn { margin: 0; }
 .mobile-bar .btn.line { flex: 0 0 auto; color: #fff; }
 .mobile-bar .btn { white-space: nowrap; padding: 10px 12px; min-height: 0; font-size: .95rem; border-radius: 999px; }
+
+/* 12/11 PC向け：LINE案内の横にQRコード（スマホ・タブレットでは出さない） */
+.line-qr { display: none; margin: 0; }
+@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
+  .line-qr { display: flex; align-items: center; gap: 10px; }
+  .line-qr img { width: 104px; height: 104px; background: #fff; padding: 6px; border: 1px solid #b9e4c6; border-radius: 8px; box-sizing: content-box; }
+  .line-qr figcaption { font-size: .8rem; line-height: 1.5; color: var(--ink-soft); }
+}
