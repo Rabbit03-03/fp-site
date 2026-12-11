@@ -1,0 +1,167 @@
+<!--
+title: 機械や車を分割払い（割賦）で買ったときの経理｜手数料の区分・減価償却・消費税・リースとの違い｜株式会社DSK
+list: 割賦で買った機械・車の経理：手数料と消費税の扱い
+description: 機械や車を割賦（分割払い）で買ったときの経理をまとめました。契約で区分された割賦手数料・利息を取得価額に含めないことができる扱い、減価償却は事業に使い始めてから、消費税の仕入税額控除は引渡しを受けた課税期間に全額、未払金の計上例、リースとの違いを表で説明します。
+updated: 2026-12-11
+-->
+<main>
+  <article class="article">
+    <p class="crumbs"><a href="{{root}}index.html">トップ</a> ／ コラム ／ 経営のお金</p>
+    <h1>機械や車を分割払い（割賦）で買ったときの経理：手数料・減価償却・消費税・リースとの違い</h1>
+    <p class="meta"><span>公開：<time datetime="2026-12-11">2026年12月11日</time></span><span>執筆：五十嵐 大輔（AFP）</span></p>
+
+    <div class="callout">
+      <p><strong>この記事の要点</strong></p>
+      <ul>
+        <li>契約で本体代金と割賦手数料・利息がはっきり分かれていれば、その手数料・利息は取得価額に含めないことができます。</li>
+        <li>減価償却は、払い終えたかどうかではなく、事業に使い始めた時から始まります。</li>
+        <li>消費税の仕入税額控除は、分割で払っていても、引渡しを受けた課税期間に本体分をまとめて行います。契約で明示された手数料・利息は非課税です。</li>
+      </ul>
+    </div>
+
+    <p>機械や車を、代金を何回かに分けて払う「割賦（かっぷ）」で買うことがあります。</p>
+    <p>支払いは数年に分かれても、経理と税金の扱いは「いつ買ったか」「いつ使い始めたか」が基準です。払った分だけ経費にする、という考え方ではありません。順番に見ていきます。</p>
+
+    <nav class="toc" aria-label="目次">
+      <strong>この記事で分かること</strong>
+      <ol>
+        <li><a href="#s1">取得価額：本体代金と割賦手数料を分ける</a></li>
+        <li><a href="#s2">減価償却はいつから始まる？</a></li>
+        <li><a href="#s3">消費税：仕入税額控除のタイミング</a></li>
+        <li><a href="#s4">計算例と仕訳のイメージ（未払金の計上）</a></li>
+        <li><a href="#s5">リースとの違い</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="s1">取得価額：本体代金と割賦手数料を分ける</h2>
+    <p>減価償却資産の取得価額は、原則として「購入代価」と「事業に使うために直接かかった費用」の合計です。引取運賃や購入手数料なども含みます。</p>
+    <p>割賦で買う場合は、支払総額に割賦手数料や利息が上乗せされます。この部分は、次の条件を満たせば取得価額に含めないことができます。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">項目</th><th scope="col">取得価額に入れるか</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">本体の購入代価</th><td>入れる</td></tr>
+          <tr><th scope="row">引取運賃・据付費など、使うために直接かかった費用</th><td>入れる</td></tr>
+          <tr><th scope="row">割賦期間分の利息・代金回収の費用（契約で本体代金と明らかに区分されている）</th><td>入れないことができる</td></tr>
+          <tr><th scope="row">登録免許税など一定の税金</th><td>入れないことができる</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>「含めないことができる」なので、含める処理もあります。含めた場合は減価償却を通じて耐用年数で経費になり、含めない場合は利息として経費にします。</p>
+    <p>取得価額は、少額減価償却資産の判定や、設備投資の税制の最低取得価額の判定にも使われます。契約書で本体代金と手数料がどう書かれているか、最初に確認してください。設備投資の税制は<a href="{{root}}column/keiei-kyouka-zeisei.html">中小企業経営強化税制の記事</a>で解説しています。</p>
+    <p class="note">出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5400.htm" rel="noopener">国税庁 No.5400 減価償却資産の取得価額</a>、<a href="https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_03_01.htm" rel="noopener">法人税基本通達7-3-2</a></p>
+
+    <h2 id="s2">減価償却はいつから始まる？</h2>
+    <p>減価償却は、代金を払い終えた時ではなく、資産を事業に使い始めた時（事業の用に供した時）から始まります。</p>
+    <div class="table-scroll">
+      <table class="ledger compare">
+        <thead><tr><th scope="col">場面</th><th scope="col">減価償却</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">分割払いの途中だが、もう使っている</th><td>使い始めた時から計上する</td></tr>
+          <tr><th scope="row">建設中・据付中で、まだ使っていない機械</th><td>減価償却資産に該当しない</td></tr>
+          <tr><th scope="row">一時休止中でも、いつでも動かせるよう手入れしている</th><td>減価償却資産に該当する</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>個人事業で年の途中に取得した場合、その年の償却費は、1年分の金額を12で割り、業務に使っていた月数を掛けて計算します。</p>
+    <p>決算月の近くで納車や据付が終わる場合は、使い始めた日が記録で分かるようにしておくと安心です。</p>
+    <p class="note">出典：<a href="https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_01_01.htm" rel="noopener">法人税基本通達7-1-3、7-1-4</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2106.htm" rel="noopener">国税庁 No.2106 定額法と定率法による減価償却</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5403.htm" rel="noopener">国税庁 No.5403 少額の減価償却資産になるかどうかの判定</a></p>
+    <p>買った機械や車は、固定資産税の「償却資産の申告」の対象になるものもあります。<a href="{{root}}column/shoukyaku-shisan-shinkoku.html">償却資産の申告の記事</a>もあわせてご覧ください。</p>
+
+    <div class="inline-cta">
+      <p>分割払いで設備を入れるときの資金繰りを、返済予定と合わせて一緒に確認します。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a></div>
+    </div>
+
+    <h2 id="s3">消費税：仕入税額控除のタイミング</h2>
+    <p>割賦で買った場合も、仕入税額控除は「資産の引渡しを受けた日」の課税期間に行います。支払いのたびに分けて控除するのではありません。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">項目</th><th scope="col">消費税の扱い</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">本体代金</th><td>引渡しを受けた課税期間に、全額を仕入税額控除の対象にする</td></tr>
+          <tr><th scope="row">減価償却資産であること</th><td>償却期間に分けず、課税仕入れを行った課税期間に控除する</td></tr>
+          <tr><th scope="row">割賦手数料・利子（契約で額が明示されている部分）</th><td>非課税（課税仕入れにならない）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>信販会社の分割払い（個別信用購入あっせん）を使う場合も、手数料が契約で明示されていれば非課税です。</p>
+    <p>本体の消費税は、分割払いが続いていても最初の課税期間にまとめて控除されます。その期の納税額が少なくなるぶん、翌期以降の支払いの資金を別に用意しておく必要があります。</p>
+    <p class="note">出典：<a href="https://www.nta.go.jp/law/tsutatsu/kihon/shohi/11/03.htm" rel="noopener">消費税法基本通達11-3-1〜11-3-3</a>、<a href="https://www.nta.go.jp/law/tsutatsu/kihon/shohi/06/03.htm" rel="noopener">消費税法基本通達6-3-1</a></p>
+
+    <h2 id="s4">計算例と仕訳のイメージ（未払金の計上）</h2>
+    <p>機械を次の条件で買い、すぐに使い始めた場合の例です。数字は説明のための仮のものです。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <tbody>
+          <tr><th scope="row">本体代金（税抜）</th><td class="n">3,000,000円</td></tr>
+          <tr><th scope="row">消費税（10%）</th><td class="n">300,000円</td></tr>
+          <tr><th scope="row">割賦手数料（契約で区分・明示）</th><td class="n">156,000円</td></tr>
+          <tr class="total"><th scope="row">支払総額（36回払い）</th><td class="n">3,456,000円（月96,000円）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>税抜経理で、手数料を取得価額に含めない場合の仕訳のイメージです。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">時点</th><th scope="col">借方</th><th scope="col">貸方</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">引渡しを受けた時</th><td>機械装置 3,000,000円<br>仮払消費税 300,000円<br>前払費用など 156,000円</td><td>未払金 3,456,000円</td></tr>
+          <tr><th scope="row">毎月の支払い</th><td>未払金 96,000円</td><td>普通預金 96,000円</td></tr>
+          <tr><th scope="row">決算</th><td>減価償却費（使い始めてからの分）<br>支払利息など（その期の手数料分）</td><td>機械装置<br>前払費用など</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>引渡しの時点で、まだ払っていない総額を未払金などの負債に計上します。</li>
+      <li>仮払消費税300,000円は、引渡しを受けた課税期間の仕入税額控除に使います。</li>
+      <li>決算書の負債を見る金融機関もあるため、残りの支払額は一覧にしておくと説明しやすくなります。</li>
+    </ul>
+    <p class="note">勘定科目の名前や手数料の期間配分の方法は、会社の会計方針によって異なります。顧問の税理士にご確認ください。</p>
+
+    <h2 id="s5">リースとの違い</h2>
+    <p>途中で解約できず、リース料の合計が資産の価格のおおむね90%を超えるようなリースは、税務上「リース取引」となり、引渡しの時に売買があったものとして扱われます。</p>
+    <div class="table-scroll">
+      <table class="ledger compare">
+        <thead><tr><th scope="col"></th><th scope="col">割賦で購入</th><th scope="col">所有権移転外リース</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">税務上の扱い</th><td>購入</td><td>引渡し時に売買があったものとして扱う</td></tr>
+          <tr><th scope="row">償却の方法</th><td>選んだ方法（定額法・定率法）と耐用年数</td><td>リース期間定額法</td></tr>
+          <tr><th scope="row">少額減価償却資産などの特例</th><td>条件を満たせば使える</td><td>使えない</td></tr>
+          <tr><th scope="row">仕入税額控除</th><td>引渡しを受けた課税期間に一括</td><td>原則は引渡し時に一括。賃借料として経理した場合は、支払った課税期間ごとの控除も認められる</td></tr>
+          <tr><th scope="row">利子・保険料相当額</th><td>契約で明示された手数料・利子は非課税</td><td>契約で明示された部分は非課税</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>どちらも支払いは分割ですが、割賦は買った時から自社の資産で、リースは税務上の扱いが契約内容で変わります。社用車の場合の比較は<a href="{{root}}column/shayousha-lease-kounyuu.html">社用車はリースか購入かの記事</a>で詳しく説明しています。</p>
+    <p class="note">出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5702.htm" rel="noopener">国税庁 No.5702 リース取引の取扱いの概要</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5704.htm" rel="noopener">国税庁 No.5704 所有権移転外リース取引</a>、<a href="https://www.nta.go.jp/law/tsutatsu/kihon/shohi/11/03.htm" rel="noopener">消費税法基本通達11-3-2</a>、<a href="https://www.nta.go.jp/law/tsutatsu/kihon/shohi/06/03.htm" rel="noopener">消費税法基本通達6-3-1</a></p>
+
+    <div class="inline-cta">
+      <p>オンラインで30分、無料でご相談いただけます。全国どこからでもご利用いただけます。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a><a class="btn ghost" href="{{root}}tool/shindan.html">1分で無料診断</a></div>
+    </div>
+
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq">
+      <details><summary>割賦手数料は取得価額に入れなければいけませんか？</summary><p>契約で本体代金と割賦期間分の利息や代金回収の費用が明らかに区分されていれば、その部分は取得価額に含めないことができます。含めない場合は利息として経費にし、含めた場合は減価償却を通じて経費になります。</p></details>
+      <details><summary>分割払いが終わる前に減価償却してもいいですか？</summary><p>はい。減価償却は、代金を払い終えたかどうかではなく、事業に使い始めた時から始まります。反対に、据付中などでまだ使っていない資産は減価償却できません。</p></details>
+      <details><summary>消費税は毎月の支払いのたびに控除するのですか？</summary><p>いいえ。割賦で買った資産の仕入税額控除は、引渡しを受けた日の課税期間にまとめて行います。契約で額が明示された割賦手数料や利子は非課税で、仕入税額控除の対象になりません。</p></details>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"割賦手数料は取得価額に入れなければいけませんか？","acceptedAnswer":{"@type":"Answer","text":"契約で本体代金と割賦期間分の利息や代金回収の費用が明らかに区分されていれば、その部分は取得価額に含めないことができます。含めない場合は利息として経費にし、含めた場合は減価償却を通じて経費になります。"}},{"@type":"Question","name":"分割払いが終わる前に減価償却してもいいですか？","acceptedAnswer":{"@type":"Answer","text":"はい。減価償却は、代金を払い終えたかどうかではなく、事業に使い始めた時から始まります。反対に、据付中などでまだ使っていない資産は減価償却できません。"}},{"@type":"Question","name":"消費税は毎月の支払いのたびに控除するのですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。割賦で買った資産の仕入税額控除は、引渡しを受けた日の課税期間にまとめて行います。契約で額が明示された割賦手数料や利子は非課税で、仕入税額控除の対象になりません。"}}]}</script>
+
+    {{line_cta}}
+
+    <aside class="author">
+      <img class="rep-photo small" src="{{root}}assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">
+      <div>
+        <p class="eyebrow">この記事を書いた人</p>
+        <p><b>五十嵐 大輔</b>（株式会社DSK 代表取締役）</p>
+        <p class="note">AFP（日本FP協会認定）、相続診断士、がんファイナンスアドバイザー、証券外務員二種。2012年の設立以来、3,000名以上のお金の相談を受けてきました。</p>
+        <p class="note"><a href="{{root}}profile.html">プロフィールを見る</a></p>
+      </div>
+    </aside>
+
+    <p class="note">この記事は一般的な情報をまとめたもので、個別の判断を行うものではありません。会計処理や税務の取扱いは契約内容や会計方針によって異なるため、実際の処理は顧問の税理士にご確認ください。内容は2026年12月時点のものです。</p>
+  </article>
+</main>
