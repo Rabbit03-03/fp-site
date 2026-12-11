@@ -547,3 +547,10 @@ details.opt summary { cursor: pointer; font-weight: 700; color: var(--accent, #1
 .after-dl .btn-row { margin: 0; }
 .after-dl-x { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 1.4rem; line-height: 1; cursor: pointer; color: #555; }
 @media (max-width: 760px) { .after-dl { bottom: 84px; } }
+
+/* 12/11：記事途中のLINE案内・スマホ下のLINEボタン */
+.line-mid { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 22px 0; padding: 14px 18px; border: 1px solid #b7e4c7; background: #f1faf4; border-radius: 12px; }
+.line-mid p { margin: 0; flex: 1 1 260px; }
+.line-mid .btn { margin: 0; }
+.mobile-bar .btn.line { flex: 0 0 auto; color: #fff; }
+.mobile-bar .btn { white-space: nowrap; padding: 10px 12px; min-height: 0; font-size: .95rem; border-radius: 999px; }

@@ -28,6 +28,10 @@ LINE_CTA = ('<div class="line-cta"><div><b>いきなり相談は、まだ早い�
             '<p class="trust-line">強引な勧誘はしません ・ 全国オンライン対応 ・ 初回30分無料</p></div>'
             f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで友だち追加</a></div>')
 
+LINE_MID = ('<div class="line-mid" data-place="line-mid"><p><b>読みながら気になったことは、LINEで気軽に質問できます。</b>'
+            '友だち追加だけでもOKです。</p>'
+            f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで質問する</a></div>')
+
 GUIDE_REL = "column/yakuin-taishokukin-guide.html"
 GUIDE_LINK = ('<div class="guide-link"><p><b>役員退職金の全体の流れ</b>　準備・退任の時期・決議と議事録・税金・退任後まで、'
               '5つのステップで読む順番をまとめています。</p>'
@@ -58,7 +62,7 @@ FOOTER = """<footer class="site-foot"><div class="wrap">
   <p class="note">当サイトでは、サイト改善のためにGoogle アナリティクスとMicrosoft Clarityを使い、Cookie等で閲覧の状況（クリックやスクロールなど）を記録しています。入力欄の内容は記録しません。詳しくは<a href="https://clarity.microsoft.com/terms" rel="noopener">Microsoft Clarityの利用規約</a>・<a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoftのプライバシーに関する声明</a>をご覧ください。</p>
   <p>&copy; 2026 株式会社DSK</p>
 </div></footer>
-<div class="mobile-bar"><a class="btn ghost tel" href="tel:08041693001">電話</a><a class="btn" href="{root}yoyaku.html">無料相談を予約</a></div>"""
+<div class="mobile-bar"><a class="btn ghost tel" href="tel:08041693001">電話</a><a class="btn line" href="https://line.me/R/ti/p/@934yeqps" rel="noopener">LINEで質問</a><a class="btn" href="{root}yoyaku.html">無料相談</a></div>"""
 
 
 ICONS = {
@@ -269,6 +273,10 @@ def render(rel, meta, body, bare, og=None):
     root = SITE_URL if rel == "404.html" else "../" * depth
     body = re.sub(r"\{\{include:([\w-]+)\}\}", lambda m: (SRC / "partials" / (m.group(1) + ".html")).read_text(encoding="utf-8"), body)
     body = body.replace("{{dl_banner}}", DL_BANNER)
+    # 12/11：記事の途中（2つ目の見出しの前）にもLINEの案内を入れる（data-place="line-mid"）
+    if rel.startswith("column/") and body.count("<h2") >= 3:
+        i1 = body.find("<h2"); i2 = body.find("<h2", i1 + 3)
+        body = body[:i2] + LINE_MID + "\n    " + body[i2:]
     body = body.replace("{{root}}", root).replace("{{site_url}}", SITE_URL).replace("{{line_cta}}", LINE_CTA)
     body = re.sub(r"\{\{icon:(\w+)\}\}", lambda m: icon_svg(m.group(1)), body)
     def hidden(m):
