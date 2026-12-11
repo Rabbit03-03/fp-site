@@ -235,6 +235,10 @@ import hashlib
 CSS_VER = hashlib.md5((SRC / "assets/style.css").read_bytes()).hexdigest()[:8]
 
 
+PREVIEW = False
+INDEX_LINK = re.compile(r'(href=")((?:\.\./)*|' + re.escape(SITE_URL) + r')((?:column/)?)index\.html(?=[#"])')
+
+
 def render(rel, meta, body, bare, og=None):
     if rel.startswith("column/") and rel != "column/index.html" and '<aside class="author">' in body:
         body = body.replace('<aside class="author">', related_html(rel, body) + DL_BANNER + '\n    <aside class="author">', 1)
@@ -367,6 +371,10 @@ def render(rel, meta, body, bare, og=None):
                 'if(a&&a.getAttribute("href").indexOf("assets/dl/")>=0){setTimeout(function(){p.hidden=false;},1200);}'
                 'if(e.target.closest&&e.target.closest(".after-dl-x"))p.hidden=true;});})();</script>')
     inner = HEADER.format(root=root) + "\n" + body + FOOTER.format(root=root) + after_dl
+    if not PREVIEW:
+        # 12/11：サイト内リンクを canonical と同じ「/」「/column/」に揃える。
+        # 「index.html」付きのURLへのリンクが多いと、Googleが別のURLを正規ページに選んでしまう（Search Console の重複の通知）
+        inner = INDEX_LINK.sub(lambda m: m.group(1) + ((m.group(2) + m.group(3)) or "./"), inner)
     if bare:
         head = head.replace(f'<title>{meta["title"]}</title>', "<title>社長向けFPサイト</title>", 1)
         return head + "\n" + inner
@@ -376,7 +384,8 @@ def render(rel, meta, body, bare, og=None):
 
 
 def main():
-    preview = "--preview" in sys.argv
+    global PREVIEW
+    preview = PREVIEW = "--preview" in sys.argv
     out = ROOT / ("preview" if preview else "docs")
     shutil.rmtree(out, ignore_errors=True)
     (out / "assets").mkdir(parents=True)
