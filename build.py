@@ -23,14 +23,14 @@ LINE_URL = "https://line.me/R/ti/p/@934yeqps"
 DL_BANNER = ('<div class="dl-banner"><img src="{{root}}assets/img/checksheet-cover.jpg" alt="" width="84" height="119" loading="lazy">'
              '<div><p><b>【無料PDF】社長のお金 見直しチェックシート</b><br>21の質問で退職金・保険・相続を点検。登録不要です。</p>'
              '<a class="btn" href="{{root}}tool/checksheet.html">無料でダウンロード</a></div></div>')
-LINE_CTA = ('<div class="line-cta"><div><b>いきなり相談は、まだ早いかなという方へ</b>'
-            '<p>LINEで友だち追加だけでもOKです。気になったことをLINEで気軽に質問できます。</p>'
-            '<p class="trust-line">強引な勧誘はしません ・ 全国オンライン対応 ・ 初回30分無料</p></div>'
-            f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで友だち追加</a></div>')
+LINE_CTA = ('<div class="line-cta"><div><b>LINE登録で「役員退職金 準備ロードマップ」（PDF・6ページ）をプレゼント</b>'
+            '<p>退任10年前からのやることチェックリスト、手取りの早見表、3つの準備方法の比べ方。友だち追加するとすぐ届きます。</p>'
+            '<p class="trust-line">強引な勧誘はしません ・ 全国オンライン対応 ・ 配信はいつでも止められます</p></div>'
+            f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで受け取る</a></div>')
 
-LINE_MID = ('<div class="line-mid" data-place="line-mid"><p><b>読みながら気になったことは、LINEで気軽に質問できます。</b>'
-            '友だち追加だけでもOKです。</p>'
-            f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで質問する</a></div>')
+LINE_MID = ('<div class="line-mid" data-place="line-mid"><p><b>LINE登録で「役員退職金 準備ロードマップ」（PDF・6ページ）をプレゼント中。</b>'
+            '友だち追加するとすぐ届きます。気になったことの質問もLINEでどうぞ。</p>'
+            f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで受け取る</a></div>')
 
 GUIDE_REL = "column/yakuin-taishokukin-guide.html"
 GUIDE_LINK = ('<div class="guide-link"><p><b>役員退職金の全体の流れ</b>　準備・退任の時期・決議と議事録・税金・退任後まで、'
