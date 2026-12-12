@@ -50,6 +50,7 @@ HEADER = """<header class="site-head"><div class="wrap">
   <a class="brand" href="{root}index.html"><b>株式会社DSK</b><small>東京の独立系FP ／ 全国の社長のご相談</small></a>
   <nav class="nav" aria-label="メイン">
     <a href="{root}houjin.html">法人のご相談</a>
+    <a href="{root}komon.html">顧問サービス</a>
     <a href="{root}column/houjin-nisa.html">法人NISA</a>
     <a href="{root}column/index.html">コラム</a>
     <a href="{root}profile.html">代表紹介</a>
@@ -60,7 +61,7 @@ HEADER = """<header class="site-head"><div class="wrap">
 
 FOOTER = """<footer class="site-foot"><div class="wrap">
   <p><b>株式会社DSK</b>　〒104-0031 東京都中央区京橋2-7-8 2F　全国オンライン対応／福岡は毎月1回対面</p>
-  <p class="foot-links"><a href="{root}company.html">会社概要</a><a href="{root}houjin.html#faq">よくあるご質問</a><a href="{root}yougo.html">用語集</a><a href="https://www.dsk-real.co.jp/blank-8" rel="noopener">個人情報保護方針</a><a href="{root}seminar.html">無料セミナー</a><a href="https://line.me/R/ti/p/@934yeqps" rel="noopener">LINE公式アカウント</a><a href="https://note.com/dsk_real_50" rel="noopener">note</a><a href="https://www.instagram.com/shacho_sonae/" rel="noopener">Instagram</a><a href="https://www.dsk-real.co.jp/" rel="noopener">個人のお客様向けサイト</a></p>
+  <p class="foot-links"><a href="{root}company.html">会社概要</a><a href="{root}komon.html">顧問サービス・料金</a><a href="{root}houjin.html#faq">よくあるご質問</a><a href="{root}yougo.html">用語集</a><a href="https://www.dsk-real.co.jp/blank-8" rel="noopener">個人情報保護方針</a><a href="{root}seminar.html">無料セミナー</a><a href="https://line.me/R/ti/p/@934yeqps" rel="noopener">LINE公式アカウント</a><a href="https://note.com/dsk_real_50" rel="noopener">note</a><a href="https://www.instagram.com/shacho_sonae/" rel="noopener">Instagram</a><a href="https://www.dsk-real.co.jp/" rel="noopener">個人のお客様向けサイト</a></p>
   <p>当サイトの情報は一般的な内容です。個別の税務判断は税理士にご確認ください。</p>
   <p class="note">当サイトでは、サイト改善のためにGoogle アナリティクスとMicrosoft Clarityを使い、Cookie等で閲覧の状況（クリックやスクロールなど）を記録しています。入力欄の内容は記録しません。詳しくは<a href="https://clarity.microsoft.com/terms" rel="noopener">Microsoft Clarityの利用規約</a>・<a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoftのプライバシーに関する声明</a>をご覧ください。</p>
   <p>&copy; 2026 株式会社DSK</p>
