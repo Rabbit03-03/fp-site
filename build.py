@@ -102,7 +102,7 @@ def og_title(meta):
     return meta.get("list") or meta["title"].split("｜")[0]
 
 
-def make_og(out, rel, meta):
+def make_og(out, rel, meta, body=""):
     """SNSでシェアされたときの見出し画像（1200x630）を作る。"""
     try:
         from PIL import Image, ImageDraw, ImageFont
@@ -111,6 +111,17 @@ def make_og(out, rel, meta):
     import os
     if not os.path.exists(OG_FONT):
         return None
+    if rel.startswith("column/") and rel != "column/index.html":
+        # 12/12：コラムは全部同じ見た目だったので、カテゴリごとの図（よく読まれる記事は記事専用の図）入りにした（eyecatch.py）
+        import eyecatch
+        cat = re.search(r"コラム ／ ([^<]+)</p>", body)
+        name = rel.replace("/", "_").replace(".html", ".jpg")
+        dest = out / "assets/og" / name
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        slug = rel[len("column/"):-len(".html")]
+        eyecatch.draw(cat.group(1).strip() if cat else "経営のお金", og_title(meta), slug=slug).save(
+            dest, quality=85, optimize=True, progressive=True)
+        return "assets/og/" + name
     name = rel.replace("/", "_").replace(".html", ".png")
     dest = out / "assets/og" / name
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -404,7 +415,7 @@ def main():
         meta, body = parse(p)
         dest = out / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        og = None if preview or rel.endswith("thanks.html") or rel == "404.html" else make_og(out, rel, meta)
+        og = None if preview or rel.endswith("thanks.html") or rel == "404.html" else make_og(out, rel, meta, body)
         dest.write_text(render(rel, meta, body, bare=preview and rel == "index.html", og=og), encoding="utf-8")
         date = meta.get("updated") or (re.search(r'<time datetime="([0-9-]+)"', body) or [None, None])[1]
         pages.append((rel, date))
