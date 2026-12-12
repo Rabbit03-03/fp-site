@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0d4a87">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/style.css?v=1ef3329a">
+<link rel="stylesheet" href="assets/style.css?v=4de1ff77">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "株式会社DSK", "url": "https://shacho.dsk-real.co.jp/", "foundingDate": "2012-11", "founder": {"@type": "Person", "name": "五十嵐大輔", "jobTitle": "代表取締役"}, "address": {"@type": "PostalAddress", "postalCode": "104-0031", "addressRegion": "東京都", "addressLocality": "中央区", "streetAddress": "京橋2-7-8 2F", "addressCountry": "JP"}, "areaServed": "JP", "sameAs": ["https://www.dsk-real.co.jp/", "https://note.com/dsk_real_50", "https://www.instagram.com/shacho_sonae/"]}</script>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zp8j9tltrl");</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X73G794F7J"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X73G794F7J');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$=".pdf"]');if(a)gtag('event','pdf_download',{file_name:a.getAttribute('href').split('/').pop(),page_path:location.pathname});var d=e.target.closest&&e.target.closest('a[href$=".docx"]');if(d)gtag('event','template_download',{file_name:d.getAttribute('href').split('/').pop(),page_path:location.pathname});var l=e.target.closest&&e.target.closest('a[href*="line.me"]');if(l)gtag('event','line_click',{page_path:location.pathname});var b=e.target.closest&&e.target.closest('a.btn');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link');gtag('event','cta_click',{cta_place:w?(w.getAttribute('data-place')||w.className.split(' ')[0]):'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});</script>
@@ -41,21 +41,7 @@
     <p class="crumbs"><a href="./">トップ</a> ／ 無料相談のご予約</p>
     <h1>無料相談のご予約</h1>
     <p>初回はオンライン（Zoomなど）で30分、無料です。ご入力いただいた内容を確認し、2営業日以内にメールで日程をご連絡します。2回目以降のご相談は1時間22,000円（税込）です。</p>
-    <ul class="assure" data-place="assure">
-      <li><b>初回30分は無料</b>（2回目以降は1時間22,000円・税込）</li>
-      <li><b>会わずに完結</b>：Zoomなどで全国どこからでも</li>
-      <li><b>強引な勧誘はしません</b>：聞くだけ・確かめるだけでも大丈夫です</li>
-      <li><b>代表が直接担当</b>：AFP・相続診断士の五十嵐が対応します</li>
-    </ul>
-    <p class="tel-line" data-place="tel">お電話でもお受けします：<a class="btn ghost" href="tel:08041693001">080-4169-3001</a> <span class="note">平日10:00〜18:00</span></p>
-    <p class="note">ご相談の時間帯の目安：火曜・木曜の10:00〜14:00ごろ。ほかの曜日・時間帯をご希望の場合も、フォームにご記入ください。</p>
-    <div class="who">
-      <img src="assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">
-      <div>
-        <p><b>代表の五十嵐 大輔（AFP・相続診断士）が直接お話をうかがいます。</b></p>
-        <p class="note">初回の30分で分かること：社長の退職金の目安額と手取り／いまの法人保険の目的と解約したときの戻り額／退任の時期と決算期の関係。強引な勧誘はしません。</p>
-      </div>
-    </div>
+    <p class="assure-line" data-place="assure-top">✓ 初回30分・無料　✓ オンラインで全国対応　✓ 強引な勧誘なし　✓ お電話も可（<a href="tel:08041693001">080-4169-3001</a>）</p>
     <p class="note">必須は「会社名・お名前・メール」の3つだけ。入力は30秒ほどです。決算書や保険証券は、日程が決まってからご用意いただければ大丈夫です。</p>
     
     <form class="form" action="https://api.web3forms.com/submit" method="POST">
@@ -136,6 +122,22 @@
       <div class="btn-row"><button class="btn" type="submit">この内容で予約を申し込む</button></div>
       <p class="note">送信後、迷惑メール防止の確認画面が表示されることがあります。</p>
     </form>
+
+    <ul class="assure" data-place="assure">
+      <li><b>初回30分は無料</b>（2回目以降は1時間22,000円・税込）</li>
+      <li><b>会わずに完結</b>：Zoomなどで全国どこからでも</li>
+      <li><b>強引な勧誘はしません</b>：聞くだけ・確かめるだけでも大丈夫です</li>
+      <li><b>代表が直接担当</b>：AFP・相続診断士の五十嵐が対応します</li>
+    </ul>
+    <p class="tel-line" data-place="tel">お電話でもお受けします：<a class="btn ghost" href="tel:08041693001">080-4169-3001</a> <span class="note">平日10:00〜18:00</span></p>
+    <p class="note">ご相談の時間帯の目安：火曜・木曜の10:00〜14:00ごろ。ほかの曜日・時間帯をご希望の場合も、フォームにご記入ください。</p>
+    <div class="who">
+      <img src="assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">
+      <div>
+        <p><b>代表の五十嵐 大輔（AFP・相続診断士）が直接お話をうかがいます。</b></p>
+        <p class="note">初回の30分で分かること：社長の退職金の目安額と手取り／いまの法人保険の目的と解約したときの戻り額／退任の時期と決算期の関係。強引な勧誘はしません。</p>
+      </div>
+    </div>
     <script>
     (function () { if (/[?&]from=shoukai/.test(location.search)) { var t = document.getElementById("msg"); if (t && !t.value) { t.value = "【ご紹介】紹介者（先生・会社名）：\n"; var d = document.querySelector("details.opt"); if (d) d.open = true; } } })();
     (function () { var m = location.search.match(/[?&]shindan=([^&]*)/); if (!m) return;
