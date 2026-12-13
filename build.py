@@ -371,7 +371,7 @@ def render(rel, meta, body, bare, og=None):
                  "if(l)gtag('event','line_click',{page_path:location.pathname});"
                  # ボタンのクリックを場所ごとに記録（GAの「イベント」→ cta_click で、cta_place 別に見られる）
                  # data-place があれば、それを場所の名前にする（記事の上・中・下を分けて見るため）
-                 "var b=e.target.closest&&e.target.closest('a.btn');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link');"
+                 "var b=e.target.closest&&e.target.closest('a.btn,a.staff-entry');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link');"
                  "gtag('event','cta_click',{cta_place:w?(w.getAttribute('data-place')||w.className.split(' ')[0]):'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});"
                  # 予約・セミナーの送信完了（generate_lead）は、GA4の管理画面で thanks.html の表示から自動で作る設定にしている
                  + "</script>")
