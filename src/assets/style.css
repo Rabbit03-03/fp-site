@@ -569,3 +569,5 @@ details.opt summary { cursor: pointer; font-weight: 700; color: var(--accent, #1
 #shacho .pros-cons, #shain .pros-cons, #shoukei .pros-cons { margin-bottom: 18px; }
 #shoukei .callout { margin-bottom: 18px; }
 #shoukei .callout p { margin: 0; }
+#ryoukin .callout.nenbarai { margin-top: 18px; }
+#ryoukin .callout.nenbarai p { margin: 0; }
