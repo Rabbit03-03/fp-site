@@ -576,3 +576,8 @@ details.opt summary { cursor: pointer; font-weight: 700; color: var(--accent, #1
 .hero .staff-entry { display: inline-block; margin: 0 0 14px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.45); border-radius: 8px; color: #fff; text-decoration: none; font-size: .86rem; line-height: 1.5; }
 .hero .staff-entry b { text-decoration: underline; text-underline-offset: 3px; }
 .hero .staff-entry:hover { background: rgba(255,255,255,.1); }
+
+/* 12/14 test: consult box above template list */
+.hinagata-top { margin: 18px 0 20px; padding: 14px 16px; border: 1px solid var(--line, #dde3ea); border-left: 4px solid var(--accent, #e0742c); border-radius: 8px; background: #fffaf5; }
+.hinagata-top p { margin: 0 0 10px; font-size: .95rem; }
+.hinagata-top .btn-row { margin: 0; gap: 8px; }
