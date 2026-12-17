@@ -1,0 +1,156 @@
+<!--
+title: 回転期間で資金繰りを見る｜売上債権・棚卸資産・買入債務の計算式と必要な運転資金の見積もり方｜株式会社DSK
+list: 売掛金・在庫の回転期間と資金繰り
+description: 売上債権・棚卸資産・買入債務の回転期間は「残高÷月商」で何か月分かを表します。月数と日数の計算式、仮の数字での計算例、3つを組み合わせた運転資本の回転期間（ロカベンの営業運転資本回転期間）から必要な運転資金を見積もる方法、長くなったときに確かめる点と短くする方法を表でまとめました。
+updated: 2026-12-17
+-->
+<main>
+  <article class="article">
+    <p class="crumbs"><a href="{{root}}index.html">トップ</a> ／ コラム ／ 経営のお金</p>
+    <h1>回転期間で資金繰りを見る｜売上債権・棚卸資産・買入債務の計算式と必要な運転資金の見積もり方</h1>
+    <p class="meta"><span>公開：<time datetime="2026-12-17">2026年12月17日</time></span><span>執筆：五十嵐 大輔（AFP）</span></p>
+
+    <div class="callout">
+      <p><strong>この記事の要点</strong></p>
+      <ul>
+        <li>回転期間は「残高 ÷ 月商」で、売掛金や在庫が売上の何か月分たまっているかを表します。日数で見るときは「残高 ÷（年間売上 ÷ 365）」です。</li>
+        <li>売上債権と棚卸資産の回転期間を足し、買入債務の回転期間を引くと、運転資本の回転期間になります。これに月商をかけると、必要な運転資金の目安が出ます。</li>
+        <li>回転期間が前の期より長くなったら、回収の遅れや売れ残り在庫がないかを確かめます。業種で水準が違うので、まずは自社の過去と比べます。</li>
+      </ul>
+    </div>
+
+    <p>決算書の貸借対照表には、売掛金・在庫・買掛金の残高が載っています。金額のままでは多いのか少ないのか分かりにくいので、売上の何か月分かに直して見るのが「回転期間」です。</p>
+    <p>この記事では、決算書や試算表の数字から回転期間を計算し、必要な運転資金を見積もる方法を説明します。月ごとのお金の出入りを管理する方法は<a href="{{root}}column/shikinguri-hyou.html">資金繰り表の記事</a>、取引条件の決め方は<a href="{{root}}column/shiharai-site.html">支払サイトの記事</a>で解説しています。</p>
+
+    <nav class="toc" aria-label="目次">
+      <strong>この記事で分かること</strong>
+      <ol>
+        <li><a href="#s1">3つの回転期間の計算式</a></li>
+        <li><a href="#s2">計算例：仮に年商1億2,000万円の会社なら</a></li>
+        <li><a href="#s3">運転資本の回転期間で必要な運転資金を見積もる</a></li>
+        <li><a href="#s4">回転期間が長くなったときに確かめること</a></li>
+        <li><a href="#s5">回転期間を短くする方法</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="s1">3つの回転期間の計算式</h2>
+    <p>財務省の法人企業統計では、3つの回転期間を次の式で計算しています。どれも分母は売上高を12で割った「月商」で、答えは「か月」です。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">指標</th><th scope="col">計算式（月数）</th><th scope="col">表すこと</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">売上債権回転期間</th><td>（受取手形＋売掛金）÷ 月商</td><td>売ってから代金を回収するまでの長さ</td></tr>
+          <tr><th scope="row">棚卸資産回転期間</th><td>棚卸資産（在庫）÷ 月商</td><td>仕入れた物が売れるまでの長さ</td></tr>
+          <tr><th scope="row">買入債務回転期間</th><td>（支払手形＋買掛金）÷ 月商</td><td>仕入れてから代金を払うまでの長さ</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>日数で見たいときは、分母を「年間売上 ÷ 365」（1日あたりの売上）にします。月数に30をかけても、おおよその日数になります。</p>
+    <p class="note">法人企業統計では、残高に期首と期末の平均を使います。手元で計算するときは、期末残高だけで計算しても傾向はつかめますが、毎回同じ方法にそろえてください。棚卸資産と買入債務は売上原価で割る方法もあります。出典：<a href="https://www.mof.go.jp/pri/reference/ssc/results/calculation.htm" rel="noopener">財務総合政策研究所 法人企業統計における財務営業比率の算式</a></p>
+
+    <h2 id="s2">計算例：仮に年商1億2,000万円の会社なら</h2>
+    <p>説明のための仮の数字です。年商1億2,000万円（月商1,000万円）で、期末の残高が次のとおりだったとします。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col"></th><th scope="col">残高</th><th scope="col">月数</th><th scope="col">日数</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">売上債権（売掛金・受取手形）</th><td class="n">1,500万円</td><td class="n">1.5か月</td><td class="n">約46日</td></tr>
+          <tr><th scope="row">棚卸資産（在庫）</th><td class="n">800万円</td><td class="n">0.8か月</td><td class="n">約24日</td></tr>
+          <tr><th scope="row">買入債務（買掛金・支払手形）</th><td class="n">700万円</td><td class="n">0.7か月</td><td class="n">約21日</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>月数は残高を月商1,000万円で割った数です。日数は残高を1日あたりの売上（1億2,000万円 ÷ 365 ＝ 約32.9万円）で割っています。</p>
+    <p>この会社は、売上の1.5か月分を回収待ちにし、0.8か月分を在庫で持ち、0.7か月分の支払いを待ってもらっている、と読めます。</p>
+
+    <h2 id="s3">運転資本の回転期間で必要な運転資金を見積もる</h2>
+    <p>3つを組み合わせると、会社がいくら立て替えているかが分かります。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <tbody>
+          <tr><th scope="row">運転資本の回転期間</th><td>売上債権回転期間 ＋ 棚卸資産回転期間 － 買入債務回転期間</td></tr>
+          <tr class="total"><th scope="row">必要な運転資金の目安</th><td>運転資本の回転期間 × 月商</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>経済産業省の「ローカルベンチマーク（ロカベン）」では、これを「営業運転資本回転期間」と呼び、6つの財務指標のうち効率性を見る指標にしています。式は（売上債権＋棚卸資産－買入債務）÷（売上高 ÷ 12）で、単位はか月です。中小企業庁のミラサポplusでは「仕入れから売上代金の回収までに、売上高の何ヶ月分の運転資金が必要か」を測る指標と説明しています。日数で計算したものは、キャッシュ・コンバージョン・サイクルと呼ばれることもあります。</p>
+    <p>計算例の会社に当てはめます。</p>
+    <div class="table-scroll">
+      <table class="ledger compare">
+        <thead><tr><th scope="col"></th><th scope="col">運転資本の回転期間</th><th scope="col">必要な運転資金</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">いまの状態</th><td class="n">1.5＋0.8－0.7 ＝ 1.6か月（約49日）</td><td class="n">1.6 × 1,000万円 ＝ 1,600万円</td></tr>
+          <tr><th scope="row">売上が2割増えた場合（期間は同じ）</th><td class="n">1.6か月</td><td class="n">1.6 × 1,200万円 ＝ 1,920万円</td></tr>
+          <tr><th scope="row">売上債権回転期間が2.0か月に延びた場合</th><td class="n">2.0＋0.8－0.7 ＝ 2.1か月</td><td class="n">2.1 × 1,000万円 ＝ 2,100万円</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>回転期間が同じでも、売上が増えれば立て替える額は増えます。回収が0.5か月遅れるだけで、この例では500万円多く資金が必要です。来期の売上計画に回転期間をかければ、追加で必要になる運転資金の目安をつかめます。</p>
+    <p class="note">ロカベンでは、受取手形に割引手形を含め、支払手形に設備の支払手形を含めないとしています。出典：<a href="https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/pdf/changepoint2018.pdf" rel="noopener">経済産業省 ローカルベンチマーク</a>、<a href="https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/pdf/pamphlet.pdf" rel="noopener">経済産業省 ロカベン パンフレット</a>、<a href="https://mirasapo-plus.go.jp/infomation/19822/" rel="noopener">ミラサポplus</a></p>
+
+    <div class="inline-cta">
+      <p>決算書の数字から回転期間を計算し、来期に必要な運転資金と借入の目安を一緒に整理します。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a></div>
+    </div>
+
+    <h2 id="s4">回転期間が長くなったときに確かめること</h2>
+    <p>回転期間の水準は業種や商売の形で大きく違います。まずは自社の前の期と比べ、長くなっていないかを見ます。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">長くなった指標</th><th scope="col">確かめること</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">売上債権回転期間</th><td>入金が遅れている取引先はないか。回収条件の長い取引先への売上が増えていないか。回収の見込みが薄い売掛金が残っていないか。</td></tr>
+          <tr><th scope="row">棚卸資産回転期間</th><td>売れ残りや動きの止まった在庫はないか。まとめ買いで在庫を積み増していないか。帳簿の在庫と実際の在庫が合っているか。</td></tr>
+          <tr><th scope="row">買入債務回転期間（短くなった場合）</th><td>仕入先から支払いを早めるよう求められていないか。現金払いの仕入が増えていないか。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>J-Net21（中小機構）は、売上債権が回収までにかかる期間がだんだん長くなっている場合、貸倒れの危険が高まっている可能性があるとし、取引先ごとの残高を少なくとも毎月確認するよう勧めています。回収が止まった売掛金への対応は<a href="{{root}}column/urikakekin-kaishuu.html">売掛金の回収の記事</a>をご覧ください。</p>
+    <p>運転資金を計算するときは、実態のない金額を除くこともJ-Net21で示されています。回収できない売掛金や売れない在庫が残っていると、回転期間は長く見え、決算書の利益も実態より大きく見えます。期末の在庫の数え方や評価損の扱いは<a href="{{root}}column/kimatsu-tanaoroshi.html">期末の棚卸の記事</a>で解説しています。</p>
+    <p class="note">ロカベンの判定では、指標の点数が2期続けて悪くなった場合などに、支援機関への相談につなげる考え方が示されています。出典：<a href="https://j-net21.smrj.go.jp/qa/financial/Q0228.html" rel="noopener">J-Net21 売掛金の回収状況を改善したい</a>、<a href="https://www.kansai.meti.go.jp/2chuusyou/saisei/rokaben_act/rokaben_act_setumeisiryou2022v3.pdf" rel="noopener">近畿経済産業局 ロカベン説明資料</a></p>
+
+    <h2 id="s5">回転期間を短くする方法</h2>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">対象</th><th scope="col">方法の例</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">売上債権</th><td>受注の段階で支払条件を書面で決める。請求書を早く出す。入金が遅れたらすぐに連絡する。取引先ごとに売掛金の残高を管理する。</td></tr>
+          <tr><th scope="row">棚卸資産</th><td>品目ごとに在庫の量と動きを見る。動かない在庫を早めに処分する。発注の量やタイミングを見直す。</td></tr>
+          <tr><th scope="row">取引先の見直し</th><td>取引先ごとに粗利率と回収条件を並べ、粗利が低く回収が遅い取引先には、値上げか回収期間の短縮を相談する。</td></tr>
+          <tr><th scope="row">買入債務</th><td>仕入先との条件を見直す。ただし支払いを延ばすことは仕入先の負担になり、下請・委託取引には法律の決まりがあります。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>J-Net21では、運転資金を前の決算と比べて増えていないか確かめ、月次で追うこと、販売先ごとの粗利率と回収条件を明らかにして定期的に見直すことを勧めています。取引をやめると資金繰りが楽になる場合もありますが、取引の打ち切りにつながることもあるので慎重に進めます。</p>
+    <p>支払条件の決まりや交渉の注意点は<a href="{{root}}column/shiharai-site.html">支払サイトの記事</a>で説明しています。</p>
+    <p class="note">出典：<a href="https://j-net21.smrj.go.jp/qa/financial/Q0759.html" rel="noopener">J-Net21 費用を削減するほかに、資金繰りをよくする方法はありませんか</a>、<a href="https://j-net21.smrj.go.jp/qa/financial/Q0228.html" rel="noopener">J-Net21 売掛金の回収状況を改善したい</a></p>
+
+    <div class="inline-cta">
+      <p>オンラインで30分、無料でご相談いただけます。全国どこからでもご利用いただけます。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a><a class="btn ghost" href="{{root}}tool/shindan.html">1分で無料診断</a></div>
+    </div>
+
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq">
+      <details><summary>回転期間は何か月なら適正ですか？</summary><p>業種や商売の形で水準が大きく違うため、一律の目安はありません。まずは自社の前の期と比べて長くなっていないかを見て、同じ業種の数値は財務省の法人企業統計などの公表資料で確認してください。</p></details>
+      <details><summary>月数と日数のどちらで計算すればよいですか？</summary><p>どちらでもかまいません。月数は残高を月商（年間売上÷12）で、日数は残高を1日あたりの売上（年間売上÷365）で割ります。大切なのは、毎回同じ方法で計算して比べることです。</p></details>
+      <details><summary>運転資本の回転期間がマイナスになることはありますか？</summary><p>買入債務の回転期間が、売上債権と棚卸資産の回転期間の合計より長いとマイナスになります。たとえば現金で売り、仕入代金をあとで払う商売では、会社が立て替えるお金が少なくなります。</p></details>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"回転期間は何か月なら適正ですか？","acceptedAnswer":{"@type":"Answer","text":"業種や商売の形で水準が大きく違うため、一律の目安はありません。まずは自社の前の期と比べて長くなっていないかを見て、同じ業種の数値は財務省の法人企業統計などの公表資料で確認してください。"}},{"@type":"Question","name":"月数と日数のどちらで計算すればよいですか？","acceptedAnswer":{"@type":"Answer","text":"どちらでもかまいません。月数は残高を月商（年間売上÷12）で、日数は残高を1日あたりの売上（年間売上÷365）で割ります。大切なのは、毎回同じ方法で計算して比べることです。"}},{"@type":"Question","name":"運転資本の回転期間がマイナスになることはありますか？","acceptedAnswer":{"@type":"Answer","text":"買入債務の回転期間が、売上債権と棚卸資産の回転期間の合計より長いとマイナスになります。たとえば現金で売り、仕入代金をあとで払う商売では、会社が立て替えるお金が少なくなります。"}}]}</script>
+
+    {{line_cta}}
+
+    <aside class="author">
+      <img class="rep-photo small" src="{{root}}assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">
+      <div>
+        <p class="eyebrow">この記事を書いた人</p>
+        <p><b>五十嵐 大輔</b>（株式会社DSK 代表取締役）</p>
+        <p class="note">AFP（日本FP協会認定）、相続診断士、がんファイナンスアドバイザー、証券外務員二種。2012年の設立以来、3,000名以上のお金の相談を受けてきました。</p>
+        <p class="note"><a href="{{root}}profile.html">プロフィールを見る</a></p>
+      </div>
+    </aside>
+
+    <p class="note">この記事は一般的な情報をまとめたもので、個別の判断を行うものではありません。計算例の数字は説明のための仮のものです。指標の計算方法や公表資料の内容は変わることがあるため、各機関の最新の案内でご確認ください。内容は2026年12月時点のものです。</p>
+  </article>
+</main>

@@ -1,0 +1,167 @@
+<!--
+title: ローカルベンチマーク（ロカベン）で自社を診断する｜財務6指標・非財務の見方と無料ツールの使い方｜株式会社DSK
+list: ロカベンで自社を診断：6つの指標と使い方
+description: ローカルベンチマーク（ロカベン）は、経済産業省が公開している「企業の健康診断」ツールです。財務の6指標の計算式と意味、非財務の4つの視点・業務フロー・商流、無料のExcelシートの入手と入力の流れ、金融機関や支援機関との対話での使い方を表でまとめました。
+updated: 2026-12-17
+-->
+<main>
+  <article class="article">
+    <p class="crumbs"><a href="{{root}}index.html">トップ</a> ／ コラム ／ 経営のお金</p>
+    <h1>ローカルベンチマーク（ロカベン）で自社を診断する｜財務6指標・非財務の見方と無料ツールの使い方</h1>
+    <p class="meta"><span>公開：<time datetime="2026-12-17">2026年12月17日</time></span><span>執筆：五十嵐 大輔（AFP）</span></p>
+
+    <div class="callout">
+      <p><strong>この記事の要点</strong></p>
+      <ul>
+        <li>ロカベンは、経済産業省が公開している「企業の健康診断」ツールです。Excelのシートを無料でダウンロードして使えます。</li>
+        <li>シートは「6つの指標」（財務）、「商流・業務フロー」と「4つの視点」（非財務）の3枚組です。直近3期分の決算数値を入れると、業種の基準と比べた結果が出ます。</li>
+        <li>点数の良し悪しより、数字の理由を非財務の内容と結びつけて説明できるかが大切です。金融機関や支援機関との対話の材料として使えます。</li>
+      </ul>
+    </div>
+
+    <p>「うちの会社は、同じ業種の中でどのくらいの位置にいるのか」。決算書を見ても、ここはなかなか分かりません。</p>
+    <p>その目安をつかむ道具が、経済産業省の「ローカルベンチマーク」、通称ロカベンです。この記事では、中身と使い方を順に説明します。</p>
+
+    <nav class="toc" aria-label="目次">
+      <strong>この記事で分かること</strong>
+      <ol>
+        <li><a href="#s1">ロカベンとは</a></li>
+        <li><a href="#s2">財務の6つの指標</a></li>
+        <li><a href="#s3">非財務：4つの視点・業務フロー・商流</a></li>
+        <li><a href="#s4">無料ツールの入手と使い方</a></li>
+        <li><a href="#s5">金融機関・支援機関との対話で使う</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="s1">ロカベンとは</h2>
+    <p>経済産業省は、ロカベンを「企業の経営状態の把握、いわゆる企業の健康診断を行うツール」と説明しています。</p>
+    <p>経営者と金融機関・支援機関が、同じシートを見ながら話し合うことを想定して作られています。経営の現状や課題をお互いに理解し、経営改善につなげることが目的です。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">シート</th><th scope="col">区分</th><th scope="col">分かること</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">6つの指標</th><td>財務</td><td>成長性・収益性・効率性・安全性などを数字で</td></tr>
+          <tr><th scope="row">商流・業務フロー</th><td>非財務</td><td>誰から仕入れ、どう作り、誰に売っているか</td></tr>
+          <tr><th scope="row">4つの視点</th><td>非財務</td><td>経営者・事業・取り巻く環境・内部管理体制</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">出典：<a href="https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/" rel="noopener">経済産業省 ローカルベンチマーク（通称：ロカベン）</a></p>
+
+    <h2 id="s2">財務の6つの指標</h2>
+    <p>財務のシートでは、次の6つの指標を計算します。計算式は経済産業省のガイドブック（企業編）にもとづいています。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">指標</th><th scope="col">計算式</th><th scope="col">見ているもの</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">売上増加率</th><td>売上高 ÷ 前年度売上高 − 1</td><td>成長性（売上が伸びているか）</td></tr>
+          <tr><th scope="row">営業利益率</th><td>営業利益 ÷ 売上高</td><td>本業の収益性</td></tr>
+          <tr><th scope="row">労働生産性</th><td>営業利益 ÷ 従業員数</td><td>1人あたりで稼ぐ力</td></tr>
+          <tr><th scope="row">EBITDA有利子負債倍率</th><td>（借入金 − 現預金）÷（営業利益 ＋ 減価償却費）</td><td>借入金を何年分の稼ぎで返せるか（健全性）</td></tr>
+          <tr><th scope="row">営業運転資本回転期間</th><td>（売上債権 ＋ 棚卸資産 − 買入債務）÷ 月商</td><td>商売に寝ているお金の量（効率性）</td></tr>
+          <tr><th scope="row">自己資本比率</th><td>純資産 ÷ 総資産</td><td>返さなくてよいお金の割合（安全性）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>6つの指標は、同じ業種・規模の基準と比べて評価され、レーダーチャートと点数で表示されます。</p>
+    <ul>
+      <li>EBITDA有利子負債倍率と営業運転資本回転期間は、数字が小さいほど良い指標です。</li>
+      <li>それ以外の4つは、数字が大きいほど良い指標です。</li>
+      <li>債務超過や営業利益がマイナスの場合は、通常とは別の扱いで評価されます。</li>
+    </ul>
+    <p>自己資本比率の考え方は<a href="{{root}}column/jiko-shihon-hiritsu.html">自己資本比率の記事</a>で詳しく解説しています。</p>
+    <p class="note">労働生産性は、ロカベンでは営業利益を使った簡易的な計算です。他の統計の「労働生産性」とは定義が異なることがあります。基準値や点数の付け方はシートの版で変わることがあるため、使う版の説明でご確認ください。出典：<a href="https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/pdf/locaben_guidbook_sdgs-dx_kigyou.pdf" rel="noopener">経済産業省 ローカルベンチマーク ガイドブック 企業編 SDGs/DX対応版（PDF）</a></p>
+
+    <h2 id="s3">非財務：4つの視点・業務フロー・商流</h2>
+    <p>数字だけでは、会社の強みや将来性は伝わりません。ロカベンでは、非財務の情報を2枚のシートで整理します。</p>
+    <h3>4つの視点</h3>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">視点</th><th scope="col">主な項目</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">経営者</th><td>経営理念・ビジョン、経営意欲、後継者の有無</td></tr>
+          <tr><th scope="row">事業</th><td>沿革（転機）、強みと弱み、IT投資や生産性向上の取り組み</td></tr>
+          <tr><th scope="row">企業を取り巻く環境・関係者</th><td>市場の動き、競合との比較、顧客のリピート率、従業員の定着率、取引金融機関</td></tr>
+          <tr><th scope="row">内部管理体制</th><td>組織体制、事業計画・経営計画の共有、研究開発・知的財産、人材育成</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>業務フローと商流</h3>
+    <ul>
+      <li><strong>業務フロー</strong>：仕入れから販売までを5段階ほどに分け、それぞれで何をしているか、他社との違いはどこかを書きます。最後に、顧客に届けている価値をまとめます。</li>
+      <li><strong>商流</strong>：仕入先・協力先と、得意先・最終の利用者を書き出します。それぞれと取引している理由、相手から選ばれている理由も書きます。</li>
+    </ul>
+    <p>ガイドブックでは「なぜ」を繰り返して、自社の魅力を掘り下げる進め方が紹介されています。</p>
+
+    <div class="inline-cta">
+      <p>決算書の数字を一緒に見ながら、ロカベンの6指標で自社の位置を確認します。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a></div>
+    </div>
+
+    <h2 id="s4">無料ツールの入手と使い方</h2>
+    <p>ロカベンのシートは、経済産業省の「ローカルベンチマーク（ロカベン）シート」のページからExcel形式で無料でダウンロードできます。2026年12月時点では、2022年度版が最新公表版として掲載されています。</p>
+    <ol class="steps four">
+      <li><span class="ic-wrap">{{icon:doc}}</span><h3>ダウンロード</h3><p>経済産業省のページから最新版のExcelを保存し、開き直して使います。</p></li>
+      <li><span class="ic-wrap">{{icon:yen}}</span><h3>数字を入れる</h3><p>業種・資本金・従業員数と、直近3期分の決算の数字を入力します。</p></li>
+      <li><span class="ic-wrap">{{icon:check}}</span><h3>結果を見る</h3><p>レーダーチャートと点数で、業種の基準との差を確認します。</p></li>
+      <li><span class="ic-wrap">{{icon:people}}</span><h3>非財務を書く</h3><p>4つの視点、業務フロー、商流を書き、数字の理由と結びつけます。</p></li>
+    </ol>
+    <ul>
+      <li>入力に使うのは決算書（貸借対照表・損益計算書）と、減価償却費などの明細です。</li>
+      <li>3期分を並べるので、1年だけの良し悪しではなく、流れが見えます。</li>
+      <li>中小企業庁の「ミラサポplus」でも、入力フォームを使ってロカベンを作成できます。利用には会員登録が必要です。</li>
+    </ul>
+    <p>年に1回の決算だけでなく、毎月の数字で同じ指標を追うと変化に早く気づけます。<a href="{{root}}column/getsuji-kessan-shisanhyou.html">月次決算と試算表の記事</a>もあわせてご覧ください。</p>
+    <p class="note">掲載されている版、ファイルの形式、入力欄の位置は変わることがあります。使う前に経済産業省のページで最新の版をご確認ください。出典：<a href="https://www.meti.go.jp/policy/economy/keiei_innovation/sangyokinyu/locaben/sheet.html" rel="noopener">経済産業省 ローカルベンチマーク（ロカベン）シート</a></p>
+
+    <h2 id="s5">金融機関・支援機関との対話で使う</h2>
+    <p>ロカベンは、自社だけで眺めるより、外の人と話すときに力を発揮します。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">相手</th><th scope="col">使い方の例</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">金融機関</th><td>財務の数字と事業の中身を一緒に伝え、事業を理解してもらう材料にする</td></tr>
+          <tr><th scope="row">支援機関（商工会議所・商工会・税理士など）</th><td>ある項目から質問してもらい、関連する項目へ話を広げて課題を見つける</td></tr>
+          <tr><th scope="row">社内</th><td>幹部や後継者と共有し、現状と目標の認識をそろえる</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>ガイドブックでは、話し合いの最後に「現状認識」「将来目標」「課題」「対応策」をまとめ欄に書き、事業計画につなげる流れが示されています。</p>
+    <p>対話の前に、次の点を準備しておくと話が進みやすくなります。</p>
+    <ul>
+      <li>点数が低い指標について、理由を自分の言葉で説明できるようにする</li>
+      <li>一時的な要因（大きな設備投資、特別な受注など）があれば、その内容と時期を書き出す</li>
+      <li>改善のために何をいつまでにやるかを、数字と一緒に示す</li>
+    </ul>
+    <p>銀行が決算書のどこを見るかは<a href="{{root}}column/ginkou-kessansho.html">銀行と決算書の記事</a>で解説しています。会社のお金の状態をひととおり見直したいときは、<a href="{{root}}tool/checksheet.html">無料のPDFチェックシート</a>もお使いいただけます。</p>
+    <p class="note">ロカベンは対話のための道具で、使ったことで融資の審査結果が決まるものではありません。金融機関がどう活用するかは、各機関にご確認ください。</p>
+
+    <div class="inline-cta">
+      <p>オンラインで30分、無料でご相談いただけます。全国どこからでもご利用いただけます。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a><a class="btn ghost" href="{{root}}tool/shindan.html">1分で無料診断</a></div>
+    </div>
+
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq">
+      <details><summary>ロカベンのシートは有料ですか？</summary><p>経済産業省のページからExcel形式のシートを無料でダウンロードできます。中小企業庁のミラサポplusでも作成できますが、会員登録が必要です。</p></details>
+      <details><summary>入力には何が必要ですか？</summary><p>業種・資本金・従業員数などの基本情報と、直近3期分の決算書の数字です。減価償却費や借入金、売上債権・棚卸資産・買入債務などの数字も使います。</p></details>
+      <details><summary>点数が低かったら、融資は受けにくくなりますか？</summary><p>ロカベンは経営の現状を共有するための道具で、点数だけで融資が決まるものではありません。数字の理由と改善の取り組みを、非財務の情報と合わせて説明することが大切です。金融機関の判断の仕方は各機関にご確認ください。</p></details>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ロカベンのシートは有料ですか？","acceptedAnswer":{"@type":"Answer","text":"経済産業省のページからExcel形式のシートを無料でダウンロードできます。中小企業庁のミラサポplusでも作成できますが、会員登録が必要です。"}},{"@type":"Question","name":"入力には何が必要ですか？","acceptedAnswer":{"@type":"Answer","text":"業種・資本金・従業員数などの基本情報と、直近3期分の決算書の数字です。減価償却費や借入金、売上債権・棚卸資産・買入債務などの数字も使います。"}},{"@type":"Question","name":"点数が低かったら、融資は受けにくくなりますか？","acceptedAnswer":{"@type":"Answer","text":"ロカベンは経営の現状を共有するための道具で、点数だけで融資が決まるものではありません。数字の理由と改善の取り組みを、非財務の情報と合わせて説明することが大切です。金融機関の判断の仕方は各機関にご確認ください。"}}]}</script>
+
+    {{line_cta}}
+
+    <aside class="author">
+      <img class="rep-photo small" src="{{root}}assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">
+      <div>
+        <p class="eyebrow">この記事を書いた人</p>
+        <p><b>五十嵐 大輔</b>（株式会社DSK 代表取締役）</p>
+        <p class="note">AFP（日本FP協会認定）、相続診断士、がんファイナンスアドバイザー、証券外務員二種。2012年の設立以来、3,000名以上のお金の相談を受けてきました。</p>
+        <p class="note"><a href="{{root}}profile.html">プロフィールを見る</a></p>
+      </div>
+    </aside>
+
+    <p class="note">この記事は一般的な情報をまとめたもので、個別の判断を行うものではありません。ロカベンのシートの版や内容、指標の基準は変わることがあるため、使う前に経済産業省のページでご確認ください。内容は2026年12月時点のものです。</p>
+  </article>
+</main>
