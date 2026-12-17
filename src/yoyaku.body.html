@@ -6,9 +6,8 @@ description: 中小企業の社長向け無料相談（オンライン30分）�
   <div class="article">
     <p class="crumbs"><a href="{{root}}index.html">トップ</a> ／ 無料相談のご予約</p>
     <h1>無料相談のご予約</h1>
-    <p>初回はオンライン（Zoomなど）で30分、無料です。ご入力いただいた内容を確認し、2営業日以内にメールで日程をご連絡します。2回目以降のご相談は1時間22,000円（税込）です。</p>
+    <p>初回はオンライン（Zoomなど）で30分、無料です。必須は「お名前・メール」の2つだけ、入力は30秒ほどです。</p>
     <p class="assure-line" data-place="assure-top">✓ 初回30分・無料　✓ オンラインで全国対応　✓ 強引な勧誘なし　✓ お電話も可（<a href="tel:08041693001">080-4169-3001</a>）</p>
-    <p class="note">必須は「お名前・メール」の2つだけ。入力は30秒ほどです。決算書や保険証券は、日程が決まってからご用意いただければ大丈夫です。</p>
     {{form_notice}}
     <form class="form" action="{{form_action}}" method="POST">
       {{form_hidden:[DSK site] New consultation booking|thanks.html}}
@@ -17,16 +16,16 @@ description: 中小企業の社長向け無料相談（オンライン30分）�
       <fieldset>
         <legend>ご連絡先</legend>
         <div class="field">
-          <label for="company">会社名 <span class="note">（任意・個人名義のご相談なら空欄で可）</span></label>
-          <input id="company" name="company" type="text" autocomplete="organization">
-        </div>
-        <div class="field">
           <label for="name">お名前 <span class="req">必須</span></label>
           <input id="name" name="name" type="text" required autocomplete="name">
         </div>
         <div class="field">
           <label for="email">メールアドレス <span class="req">必須</span></label>
           <input id="email" name="email" type="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="company">会社名 <span class="note">（任意・個人名義のご相談なら空欄で可）</span></label>
+          <input id="company" name="company" type="text" autocomplete="organization">
         </div>
       </fieldset>
 
@@ -89,6 +88,7 @@ description: 中小企業の社長向け無料相談（オンライン30分）�
       <div class="btn-row"><button class="btn" type="submit">この内容で予約を申し込む</button></div>
       <p class="note">送信後、迷惑メール防止の確認画面が表示されることがあります。</p>
     </form>
+    <p class="note" data-place="yoyaku-after">2回目以降のご相談は1時間22,000円（税込）です。決算書や保険証券は、日程が決まってからご用意いただければ大丈夫です。</p>
 
     <ul class="assure" data-place="assure">
       <li><b>初回30分は無料</b>（2回目以降は1時間22,000円・税込）</li>
