@@ -582,3 +582,4 @@ details.opt summary { cursor: pointer; font-weight: 700; color: var(--accent, #1
 .hinagata-top p { margin: 0 0 10px; font-size: .95rem; }
 .hinagata-top .btn-row { margin: 0; gap: 8px; }
 .hero .staff-entry[hidden] { display: none; }
+.after-dl .btn-row { flex-wrap: wrap; gap: 8px; }
