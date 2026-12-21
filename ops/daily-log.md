@@ -196,3 +196,16 @@
 - 発見：社長共有PDF（pdf_download 1日2〜4件。担当者→社長への回覧に使われている可能性）の中の予約・記事のURLは、すべて旧アドレス（rabbit03-03.github.io/fp-site）の文字だけで、クリックできるリンクがない。3つのPDF（shacho-houkoku-taishokukin／shacho-checksheet／yakuin-taishokukin-roadmap）とも同じ。scripts/gen_pdf.py は新アドレス対応済みだが、チェックシートのPDFは作り直されていない
 - 仮説⑬（申込み率）：PDFを社長に回しても、社長がそこから予約できない（リンクが押せない・旧URL）。押せるリンク（utm_source=pdf 付き）にすれば、回覧経由の予約・LINE登録が生まれる
 - テスト（12/21実施予定）：①scripts/gen_pdf.py で shacho-checksheet.pdf を作り直し、予約・サイトのURLを押せるリンク（<a href> ・utm_source=pdf&utm_medium=checksheet）にする ②shacho-houkoku-taishokukin.pdf と yakuin-taishokukin-roadmap.pdf は元のHTMLが無いので、pypdf で既存の文字の位置にリンク注釈（新アドレス・utm付き）を重ねる、または内容を読み取って同じ構成で作り直す（文言・数字は変えない）。どちらもPDFを画像にして目で確認。集客は月曜の週次判定（growth-plan.md の G1〜G5、Search Console・Bing）
+
+## 2026-12-20（日）の数字
+- セッション 43 ／ ユーザー 約38（GA4 35〜37）／ 表示 46（前週日曜12/13は34セッション・約28人）
+- 流入：Bing 15、直接 14、Google 9、Yahoo 2、ChatGPT 2、不明 1
+- 上位ページ：顧問サービス 5（0人＝計測上の内部閲覧の可能性）、議事録 3（キーイベント2）、役員退職金ガイド 3（2分）、代表交代 2、保険の受取人 2（4分01秒）、事前確定届出給与の届出書 2、従業員への貸付 2、廃業とお金 1（7分19秒・キーイベント1）
+- 行動：cta_click 4・template_download 2 → DL以外 2、**line_click 1**、相談申込み 0
+- 直近7日（12/14〜12/20）：約680人・1日平均 約97人・申込み0件（目標 1日500人・0.5%）
+- 評価（after-dl の計算ツールボタン）：日曜で /tool/taishokukin.html は上位外。DL以外のクリック2（うちLINE 1）。判断にはまだ少ない
+- 評価（代表交代の相談案内）：日曜2人・43秒。判断にはまだ少ない
+- 実施（12/21・申込み率 仮説⑬）：社長共有PDF3種（shacho-checksheet／shacho-houkoku-taishokukin／yakuin-taishokukin-roadmap）に、PyMuPDFで押せるリンクを重ねた（予約・LINE・解説記事・計算ツール・議事録の記事へ。URLに utm_source=pdf&utm_medium=checksheet／houkoku／roadmap）。文字はpdftotextで元と同一を確認、見た目も変化なし。scripts/add_pdf_links.py を追加。元ファイルは /tmp/pdfwork に退避
+- 週次判定：growth-plan.md に追記（Search Console 28日 表示1.24万・クリック79、登録424ページ。Bing 10日でクリック268。G3の小規模共済は表示3倍・クリック3）
+- 仮説⑭（申込み率）：Bingで「事前確定届出給与に関する届出書（記載例）」の検索が増えているが、その記事は平均11〜27秒と短い。記載例を探す人は、そのまま使えるWordを求めている（Wordひな形のある議事録の記事がDL・キーイベントとも最多）
+- テスト（12/22実施予定）：事前確定届出給与の届出書の記事にある「株主総会議事録（議案部分）の記載例」を、既存の議事録ひな形と同じ作り方（/home/claude/scripts/hinagata.js 系、フッターに予約リンク utm_source=hinagata）でWord化し、記事とひな形一覧に無料DLとして追加（data-place を付ける。記事の記載例の文言のまま）。集客G2：新記事1本（Bingで表示が多いのに記事がない／弱い題材を優先。一次情報で確認）
