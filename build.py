@@ -35,6 +35,9 @@ LINE_MID = ('<div class="line-mid" data-place="line-mid"><p><b>LINE登録で「�
             '友だち追加するとすぐ届きます。気になったことの質問もLINEでどうぞ。</p>'
             f'<a class="btn line" href="{LINE_URL}" rel="noopener">LINEで受け取る</a>' + LINE_QR + '</div>')
 
+AI_TOP = ('<p class="ai-top" data-place="ai-top" hidden><a class="ai-top-link" href="{{root}}yoyaku.html">AIの答えを、あなたの会社の数字に当てはめるには：<b>オンライン30分で一緒に整理します（初回無料）</b> →</a></p>'
+          '<script>try{var r=document.referrer||"",q=location.search||"";if(/chatgpt\\.com|openai|perplexity|gemini\\.google|copilot\\.microsoft|claude\\.ai/i.test(r+" "+q)){var e=document.querySelector(".ai-top");if(e)e.hidden=false;}}catch(e){}</script>')
+
 GUIDE_REL = "column/yakuin-taishokukin-guide.html"
 GUIDE_LINK = ('<div class="guide-link"><p><b>役員退職金の全体の流れ</b>　準備・退任の時期・決議と議事録・税金・退任後まで、'
               '5つのステップで読む順番をまとめています。</p>'
@@ -296,6 +299,11 @@ def render(rel, meta, body, bare, og=None):
     if rel.startswith("column/") and body.count("<h2") >= 3:
         i1 = body.find("<h2"); i2 = body.find("<h2", i1 + 3)
         body = body[:i2] + LINE_MID + "\n    " + body[i2:]
+    # 12/23：AI（ChatGPT・Perplexity・Gemini など）から来た人にだけ、冒頭の要点の下に相談の1行を出す（data-place="ai-top"）
+    if rel.startswith("column/") and '<div class="callout">' in body:
+        j = body.find('<div class="callout">'); k = body.find("</div>", j)
+        if k > 0:
+            body = body[:k + 6] + "\n    " + AI_TOP + body[k + 6:]
     body = body.replace("{{root}}", root).replace("{{site_url}}", SITE_URL).replace("{{line_cta}}", LINE_CTA)
     body = re.sub(r"\{\{icon:(\w+)\}\}", lambda m: icon_svg(m.group(1)), body)
     def hidden(m):
@@ -371,7 +379,7 @@ def render(rel, meta, body, bare, og=None):
                  "if(l)gtag('event','line_click',{page_path:location.pathname});"
                  # ボタンのクリックを場所ごとに記録（GAの「イベント」→ cta_click で、cta_place 別に見られる）
                  # data-place があれば、それを場所の名前にする（記事の上・中・下を分けて見るため）
-                 "var b=e.target.closest&&e.target.closest('a.btn,a.staff-entry');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link');"
+                 "var b=e.target.closest&&e.target.closest('a.btn,a.staff-entry,a.ai-top-link');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link');"
                  "gtag('event','cta_click',{cta_place:w?(w.getAttribute('data-place')||w.className.split(' ')[0]):'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});"
                  # 予約・セミナーの送信完了（generate_lead）は、GA4の管理画面で thanks.html の表示から自動で作る設定にしている
                  + "</script>")
