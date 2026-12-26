@@ -379,7 +379,8 @@ def render(rel, meta, body, bare, og=None):
                  "if(l)gtag('event','line_click',{page_path:location.pathname});"
                  # ボタンのクリックを場所ごとに記録（GAの「イベント」→ cta_click で、cta_place 別に見られる）
                  # data-place があれば、それを場所の名前にする（記事の上・中・下を分けて見るため）
-                 "var b=e.target.closest&&e.target.closest('a.btn,a.staff-entry,a.ai-top-link');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link');"
+                 # 12/26：「other」を減らすため .offer-cta・.faq・.toc・.hinagata-top・.after-dl・.author・.site-foot・main を追加（main はクラスが無いので main と記録される）
+                 "var b=e.target.closest&&e.target.closest('a.btn,a.staff-entry,a.ai-top-link');if(b){var w=b.closest('[data-place],.inline-cta,.line-cta,.mobile-bar,.dl-banner,.hero,.cta,.related,.sim-result,.site-head,.guide-link,.offer-cta,.faq,.toc,.hinagata-top,.after-dl,.author,.site-foot,main');"
                  "gtag('event','cta_click',{cta_place:w?(w.getAttribute('data-place')||w.className.split(' ')[0]):'other',cta_text:b.textContent.trim().slice(0,30),link_url:b.getAttribute('href'),page_path:location.pathname});}});"
                  # 予約・セミナーの送信完了（generate_lead）は、GA4の管理画面で thanks.html の表示から自動で作る設定にしている
                  + "</script>")
