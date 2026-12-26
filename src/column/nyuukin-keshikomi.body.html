@@ -1,0 +1,156 @@
+<!--
+title: 入金の消込と売掛金の残高管理｜請求との突き合わせ、手数料差引・まとめ入金・一部入金の扱い、年齢表と残高確認｜株式会社DSK
+list: 入金の消込と売掛金の残高管理：合わない入金の扱いと年齢表
+description: 入金があったら、どの請求の代金かを突き合わせて売掛金を消します。これが消込です。振込手数料を引かれた入金、複数の請求をまとめた入金、一部だけの入金の扱い方、取引先別の売掛金元帳と年齢表（滞留管理）の作り方、毎月の残高確認と取引先との残高確認の手順を表でまとめました。
+updated: 2026-12-26
+-->
+<main>
+  <article class="article">
+    <p class="crumbs"><a href="{{root}}index.html">トップ</a> ／ コラム ／ 経営のお金</p>
+    <h1>入金の消込と売掛金の残高管理｜合わない入金の扱いと、年齢表で滞留を見つける方法</h1>
+    <p class="meta"><span>公開：<time datetime="2026-12-26">2026年12月26日</time></span><span>執筆：五十嵐 大輔（AFP）</span></p>
+
+    <div class="callout">
+      <p><strong>この記事の要点</strong></p>
+      <ul>
+        <li>消込は、入金を「どの請求の代金か」と1件ずつ結びつけて、売掛金を消す作業です。合計額だけで合わせると、未回収の請求が埋もれます。</li>
+        <li>手数料差引・まとめ入金・一部入金は、差額の理由を確かめてから処理します。理由が分からない差額は、残したまま取引先に確認します。</li>
+        <li>取引先別の売掛金元帳から、請求からの経過期間ごとに残高を分けた年齢表を毎月作ると、回収が遅れている請求がすぐ見つかります。</li>
+      </ul>
+    </div>
+
+    <p>売上が立っても、入金されるまではお金になりません。入金のたびに請求と突き合わせて売掛金を消していく作業を「消込（けしこみ）」といいます。</p>
+    <p>消込があいまいだと、試算表の売掛金が実際と合わなくなり、払ってもらっていない請求にも気づけません。この記事では、消込の手順と、売掛金の残高を毎月確かめる方法をまとめます。</p>
+
+    <nav class="toc" aria-label="目次">
+      <strong>この記事で分かること</strong>
+      <ol>
+        <li><a href="#s1">消込とは何か、なぜ1件ずつ合わせるのか</a></li>
+        <li><a href="#s2">請求と入金を突き合わせる手順</a></li>
+        <li><a href="#s3">金額が合わない入金の扱い</a></li>
+        <li><a href="#s4">売掛金元帳と年齢表で滞留を見つける</a></li>
+        <li><a href="#s5">月次の残高確認と取引先との残高確認</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="s1">消込とは何か、なぜ1件ずつ合わせるのか</h2>
+    <p>中小機構のJ-Net21でも、売掛金の金額と回収期日を顧客別に一覧にし、入金があったら消し込むこと、請求書の出し忘れに注意することが勧められています。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">合わせ方</th><th scope="col">起きやすいこと</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">取引先ごとの合計額だけで合わせる</th><td>古い請求が未回収のまま、新しい入金で隠れる。差額の原因が後から追えない</td></tr>
+          <tr><th scope="row">請求書1件ごとに入金を結びつける</th><td>どの請求が、いつ、いくら残っているかが分かる。督促や確認の相手と金額がはっきりする</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>請求書番号や請求日で1件ずつ結びつけておくと、残っている売掛金の「中身」を説明できます。決算で作る勘定科目内訳明細書でも、売掛金は相手先ごとの期末残高を書きます。</p>
+    <p class="note">出典：<a href="https://j-net21.smrj.go.jp/startup/manual/list8/8-3-2.html" rel="noopener">J-Net21「債権・債務の管理」</a></p>
+
+    <h2 id="s2">請求と入金を突き合わせる手順</h2>
+    <ol class="steps four">
+      <li><span class="ic-wrap">{{icon:doc}}</span><h3>請求の一覧</h3><p>請求書番号、取引先、請求日、金額、支払期日を一覧にします。</p></li>
+      <li><span class="ic-wrap">{{icon:yen}}</span><h3>入金の確認</h3><p>通帳や入出金明細で、日付、振込名義、金額を見ます。</p></li>
+      <li><span class="ic-wrap">{{icon:check}}</span><h3>結びつける</h3><p>どの請求の代金かを決め、売掛金を消します。</p></li>
+      <li><span class="ic-wrap">{{icon:people}}</span><h3>残りを確認</h3><p>期日を過ぎて残る請求と、理由の分からない差額を洗い出します。</p></li>
+    </ol>
+    <p>突き合わせの手がかりは、次の順に見ると迷いにくくなります。</p>
+    <ul>
+      <li>振込名義：会社名と振込名義が違う取引先（親会社名、カナの略称など）は、一覧に名義を書いておく</li>
+      <li>金額：請求額とぴったり合うか。合わなければ次の章の扱いへ</li>
+      <li>時期：支払期日の前後か。期日よりかなり前なら前受けの可能性もある</li>
+    </ul>
+    <p>入金の頻度が多い場合は、週1回など決まった曜日に消込をすると、月末にまとめて行うよりも差額の原因を追いやすくなります。</p>
+
+    <h2 id="s3">金額が合わない入金の扱い</h2>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">入金の形</th><th scope="col">確かめること</th><th scope="col">消込の考え方</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">振込手数料を差し引いた入金</th><td>差額が手数料の額か。手数料をどちらが持つ取り決めか</td><td>請求額を全額消し、差額は手数料として処理する。取り決めがなければ取引先に確認</td></tr>
+          <tr><th scope="row">複数の請求をまとめた入金</th><td>どの請求書の合計か。支払明細や支払通知書があるか</td><td>明細に沿って請求1件ずつに割り振る。合計が合っても、割り振りまで行う</td></tr>
+          <tr><th scope="row">一部だけの入金</th><td>分割の約束か、値引きや返品の差し引きか、単なる不足か</td><td>入った分だけ消し、残りは売掛金として残す。理由が分かるまで値引きなどにしない</td></tr>
+          <tr><th scope="row">請求より多い入金</th><td>二重払いか、次回分の前払いか</td><td>超えた分は売掛金から消さず、預り金や前受金などで区別して取引先に確認</td></tr>
+          <tr><th scope="row">相手が分からない入金</th><td>振込名義、金額、時期に合う請求がないか</td><td>仮受金などで一時的に受けておき、早めに相手を特定する</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>例えば、請求110,000円に対して100,000円の入金なら、100,000円分だけ消し、10,000円は売掛金として残します。取引先から値引きや相殺の連絡があって初めて、その処理に振り替えます。</p>
+    <p>振込手数料の仕訳とインボイスの扱いは<a href="{{root}}column/furikomi-tesuuryou-keiri.html">振込手数料を差し引かれたときの経理</a>、返品・値引きは<a href="{{root}}column/henpin-nebiki-keiri.html">返品・値引きの経理</a>、取引先の買掛金と差し引く場合は<a href="{{root}}column/sousai-keiri.html">売掛金と買掛金の相殺</a>で解説しています。カード決済などの入金は<a href="{{root}}column/cashless-kessai-keiri.html">キャッシュレス決済の経理</a>をご覧ください。</p>
+
+    <div class="inline-cta">
+      <p>売掛金の残高が合わない、回収の遅れが資金繰りに響いている、といったお悩みを一緒に整理します。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a></div>
+    </div>
+
+    <h2 id="s4">売掛金元帳と年齢表で滞留を見つける</h2>
+    <p>売掛金元帳（得意先元帳）は、取引先ごとに売上と入金、残高を記録する帳簿です。国税庁は、法人が保存する帳簿の例として売掛金元帳を挙げています。保存期間は原則7年間で、青色申告で欠損金が生じた事業年度などは10年間です。</p>
+    <p>元帳の残高を、請求日（または支払期日）からの経過期間で分けたものが年齢表（エイジングリスト）です。形は次のとおりです。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">取引先</th><th scope="col">期日前</th><th scope="col">期日超過1か月以内</th><th scope="col">1〜3か月</th><th scope="col">3か月超</th><th scope="col">合計</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">取引先ごとに1行</th><td>通常の売掛金</td><td>入金漏れ・消込漏れを確認</td><td>取引先に連絡</td><td>回収の手順と与信を見直す</td><td>元帳の残高と一致させる</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>年齢表の合計は、元帳と試算表の売掛金残高に一致させる</li>
+      <li>期日を過ぎた請求は、まず自社の消込漏れや請求ミスがないかを確かめる</li>
+      <li>毎月同じ相手先・同じ金額が残り続けていないかを見る</li>
+    </ul>
+    <p>中小企業の会計に関する基本要領では、回収不能のおそれがある債権は、回収不能と見込まれる額を貸倒引当金として計上するとされています。年齢表は、その判断の材料にもなります。</p>
+    <p>期日を過ぎた請求の督促や法的手続は<a href="{{root}}column/urikakekin-kaishuu.html">売掛金の入金が遅れたときの手順</a>、取引先ごとの与信の決め方は<a href="{{root}}column/torihikisaki-yoshin.html">取引先の倒産に備える与信管理</a>、貸倒れの処理は<a href="{{root}}column/kashidaore-sonkin.html">貸倒損失の記事</a>で解説しています。</p>
+    <p class="note">出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5930.htm" rel="noopener">国税庁 No.5930 帳簿書類等の保存期間</a>、<a href="https://www.fsa.go.jp/news/23/sonota/20120201-1/01.pdf" rel="noopener">金融庁「中小企業の会計に関する基本要領」（中小企業の会計に関する検討会 報告書）</a></p>
+
+    <h2 id="s5">月次の残高確認と取引先との残高確認</h2>
+    <p>毎月の締めでは、次の3つが同じ金額になっているかを確かめます。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">見るもの</th><th scope="col">合わないときに疑うこと</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">試算表の売掛金</th><td>売上の計上漏れ・二重計上、入金の科目違い</td></tr>
+          <tr><th scope="row">売掛金元帳（取引先別）の合計</th><td>取引先の付け間違い、仮受金のまま残った入金</td></tr>
+          <tr><th scope="row">未入金の請求書の合計</th><td>請求書の出し忘れ、消込漏れ</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>決算期末などの節目には、取引先と残高を突き合わせる方法もあります。自社の残高を記した確認書を送り、相手の買掛金の残高と合っているかを返してもらうものです。</p>
+    <ul>
+      <li>基準日（月末や期末）と、その日時点の残高を明記する</li>
+      <li>差異があれば、請求書番号単位で内訳を出してもらう</li>
+      <li>差異の原因として、締め日の違い、未着の請求書、相手側での値引き処理などを確かめる</li>
+    </ul>
+    <p>決算では、売掛金の内訳書に相手先別の期末残高を書きます。国税庁の記載要領では、相手先別の期末現在高が50万円以上のものは個別に書き、その他はまとめて書くとされています。元帳の残高が正しければ、内訳書もそのまま作れます。</p>
+    <p>毎月の締めの全体の流れは<a href="{{root}}column/getsuji-kessan-shisanhyou.html">月次決算と試算表の見方</a>、内訳書の書き方は<a href="{{root}}column/kanjou-uchiwake.html">勘定科目内訳明細書の記事</a>、売掛金が資金繰りに与える影響は<a href="{{root}}column/kaiten-kikan-shikinguri.html">回転期間で資金繰りを見る</a>で解説しています。</p>
+    <p class="note">出典：<a href="https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/hojin/shinkoku/pdf/0023006-115.pdf" rel="noopener">国税庁「内訳書」記載要領</a>。取引先への残高確認は法律で決まった手続ではありません。書式や時期は、顧問税理士と相談して決めてください。</p>
+
+    <div class="inline-cta">
+      <p>オンラインで30分、無料でご相談いただけます。全国どこからでもご利用いただけます。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a><a class="btn ghost" href="{{root}}tool/shindan.html">1分で無料診断</a></div>
+    </div>
+
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq">
+      <details><summary>取引先ごとの合計が合っていれば、請求1件ずつの消込は不要ですか？</summary><p>合計だけで合わせると、古い請求が未回収のまま新しい入金で隠れることがあります。請求書番号や請求日で1件ずつ結びつけておくと、どの請求がいくら残っているかを説明でき、督促や確認の相手と金額もはっきりします。</p></details>
+      <details><summary>一部だけ入金されたとき、残りはどう処理しますか？</summary><p>入金された分だけ売掛金を消し、残りは売掛金のまま残します。分割の約束か、値引きや返品の差し引きか、単なる不足かを取引先に確かめ、値引きなどの連絡があって初めてその処理に振り替えます。</p></details>
+      <details><summary>年齢表はどのくらいの頻度で作ればよいですか？</summary><p>月次の締めに合わせて毎月作ると、期日を過ぎた請求に早く気づけます。年齢表の合計は、売掛金元帳と試算表の売掛金残高に一致させます。</p></details>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"取引先ごとの合計が合っていれば、請求1件ずつの消込は不要ですか？","acceptedAnswer":{"@type":"Answer","text":"合計だけで合わせると、古い請求が未回収のまま新しい入金で隠れることがあります。請求書番号や請求日で1件ずつ結びつけておくと、どの請求がいくら残っているかを説明でき、督促や確認の相手と金額もはっきりします。"}},{"@type":"Question","name":"一部だけ入金されたとき、残りはどう処理しますか？","acceptedAnswer":{"@type":"Answer","text":"入金された分だけ売掛金を消し、残りは売掛金のまま残します。分割の約束か、値引きや返品の差し引きか、単なる不足かを取引先に確かめ、値引きなどの連絡があって初めてその処理に振り替えます。"}},{"@type":"Question","name":"年齢表はどのくらいの頻度で作ればよいですか？","acceptedAnswer":{"@type":"Answer","text":"月次の締めに合わせて毎月作ると、期日を過ぎた請求に早く気づけます。年齢表の合計は、売掛金元帳と試算表の売掛金残高に一致させます。"}}]}</script>
+
+    {{line_cta}}
+
+    <aside class="author">
+      <img class="rep-photo small" src="{{root}}assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">
+      <div>
+        <p class="eyebrow">この記事を書いた人</p>
+        <p><b>五十嵐 大輔</b>（株式会社DSK 代表取締役）</p>
+        <p class="note">AFP（日本FP協会認定）、相続診断士、がんファイナンスアドバイザー、証券外務員二種。2012年の設立以来、3,000名以上のお金の相談を受けてきました。</p>
+        <p class="note"><a href="{{root}}profile.html">プロフィールを見る</a></p>
+      </div>
+    </aside>
+
+    <p class="note">この記事は一般的な情報をまとめたもので、個別の判断を行うものではありません。個別の仕訳や税務の扱いは、顧問税理士や国税庁の案内でご確認ください。内容は2026年12月時点のものです。</p>
+  </article>
+</main>
