@@ -1,0 +1,169 @@
+<!--
+title: 在庫の適正量はどう決める？棚卸資産回転期間の見方と品目別の見直し（ABC分析・長期滞留在庫）｜株式会社DSK
+list: 在庫の適正量と回転期間の見方
+description: 在庫は多すぎると資金が眠り、保管費や値下がりの損が出ます。少なすぎると欠品で売り逃します。棚卸資産回転期間の計算式と仮の数字での計算例、品目別に見る方法、ABC分析で過剰在庫の候補を探す手順、長く動かない在庫の扱いを、中小機構（J-Net21）の解説をもとに表でまとめました。
+updated: 2026-12-27
+-->
+<main>
+  <article class="article">
+    <p class="crumbs"><a href="{{root}}index.html">トップ</a> ／ コラム ／ 経営のお金</p>
+    <h1>在庫の適正量はどう決める？棚卸資産回転期間の見方と品目別の見直し（ABC分析・長期滞留在庫）</h1>
+    <p class="meta"><span>公開：<time datetime="2026-12-27">2026年12月27日</time></span><span>執筆：五十嵐 大輔（AFP）</span></p>
+
+    <div class="callout">
+      <p><strong>この記事の要点</strong></p>
+      <ul>
+        <li>在庫は「形を変えたお金」です。多すぎると資金が眠り、保管費や値下げ・廃棄の損が出ます。少なすぎると欠品で売る機会を逃します。</li>
+        <li>棚卸資産回転期間は「在庫 ÷ 月商」で、在庫が売上の何か月分あるかを表します。適正な水準は業種や商売の形で大きく違うので、自社の過去と比べます。</li>
+        <li>会社全体の数字だけでなく、品目ごとに売上と在庫を並べます。ABC分析で売上が少ないのに在庫が多い品目を見つけ、長く動かない在庫は早めに処分を決めます。</li>
+      </ul>
+    </div>
+
+    <p>在庫は少なすぎても多すぎても困ります。では、どのくらいが「ちょうどよい」のでしょうか。</p>
+    <p>この記事では、在庫の量がお金にどう響くかを整理し、棚卸資産回転期間で自社の在庫を測る方法と、品目ごとに見直す手順を説明します。売掛金や買掛金も含めた回転期間全体と運転資金の見積もりは<a href="{{root}}column/kaiten-kikan-shikinguri.html">回転期間と資金繰りの記事</a>、決算での棚卸と評価損は<a href="{{root}}column/kimatsu-tanaoroshi.html">期末の棚卸の記事</a>で解説しています。</p>
+
+    <nav class="toc" aria-label="目次">
+      <strong>この記事で分かること</strong>
+      <ol>
+        <li><a href="#s1">在庫が多すぎる・少なすぎるとお金はどうなるか</a></li>
+        <li><a href="#s2">棚卸資産回転期間の計算と見方</a></li>
+        <li><a href="#s3">適正在庫の考え方</a></li>
+        <li><a href="#s4">品目別に見直す（ABC分析）</a></li>
+        <li><a href="#s5">長く動かない在庫の扱い</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="s1">在庫が多すぎる・少なすぎるとお金はどうなるか</h2>
+    <p>仕入代金は、商品が売れる前に払います。売れるまでの間、そのお金は在庫の形で倉庫に眠っています。</p>
+    <div class="table-scroll">
+      <table class="ledger compare">
+        <thead><tr><th scope="col"></th><th scope="col">多すぎる場合</th><th scope="col">少なすぎる場合</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">手元の資金</th><td>仕入代金が在庫に固定され、自由に使える現金が減る。借入で仕入れていれば利息もかかる</td><td>資金は眠らない</td></tr>
+          <tr><th scope="row">かかる費用</th><td>倉庫の賃料、保険料、運搬や入出庫・棚卸の手間、破損や減耗</td><td>急ぎの仕入や小口の配送で、仕入や物流のコストが上がることがある</td></tr>
+          <tr><th scope="row">売上・利益</th><td>流行遅れや品質の劣化で値下げ・廃棄になり、見込んだ利益が出ない</td><td>欠品で注文を受けられず、売る機会を逃す。急な需要の伸びに応えられない</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>中小機構のJ-Net21は、在庫の利益率はゼロなのに金利の負担は残ると説明しています。一方で、在庫には欠品を防ぎ、交換の求めにすぐ応えられる利点もあります。どちらを重く見るかを会社の方針として決めることが大切です。</p>
+    <p class="note">出典：<a href="https://j-net21.smrj.go.jp/solution/qa/procurement/Q0270.html" rel="noopener">J-Net21 在庫を多めにもつことの悪影響</a>、<a href="https://j-net21.smrj.go.jp/startup/manual/list9/9-1-9.html" rel="noopener">J-Net21 小売業の在庫費用削減策</a>、<a href="https://j-net21.smrj.go.jp/solution/handbook/finance/stock.html" rel="noopener">J-Net21 過剰在庫を見直す</a></p>
+
+    <h2 id="s2">棚卸資産回転期間の計算と見方</h2>
+    <p>在庫の金額だけでは、多いのか少ないのか分かりません。売上の何か月分かに直したのが棚卸資産回転期間です。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">単位</th><th scope="col">計算式</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">月数</th><td>棚卸資産 ÷（年間売上高 ÷ 12）</td></tr>
+          <tr><th scope="row">日数</th><td>棚卸資産 ÷（年間売上高 ÷ 365）</td></tr>
+          <tr><th scope="row">回転率（参考）</th><td>年間売上高 ÷ 棚卸資産（12回転なら約1か月分）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>財務省の法人企業統計では、棚卸資産に期首と期末の平均を使っています。売上原価で割る方法もあるので、どちらにするか決めて毎回そろえます。</p>
+    <p>説明のための仮の数字で計算します。年商6,000万円（月商500万円）の会社です。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col"></th><th scope="col">在庫</th><th scope="col">回転期間</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">前の期</th><td class="n">500万円</td><td class="n">1.0か月（約30日）</td></tr>
+          <tr><th scope="row">今の期</th><td class="n">750万円</td><td class="n">1.5か月（約46日）</td></tr>
+          <tr class="total"><th scope="row">差（在庫に眠った資金）</th><td class="n">250万円</td><td class="n">0.5か月</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>売上は同じなのに、在庫が0.5か月分多くなりました。その分の250万円は、仕入代金として出ていったまま戻っていないお金です。</p>
+    <p>見るときのポイントは3つです。</p>
+    <ul>
+      <li><strong>業種で水準が違う：</strong>仕入れて売る小売・卸、見込みで作る製造業、受注してから作る会社、在庫をほとんど持たないサービス業では、適正な水準がまったく違います。他業種の数字と比べても意味がありません。</li>
+      <li><strong>自社の過去と比べる：</strong>前の期や前年同月と比べて長くなっていないかを見ます。季節で在庫が増減する商売は、同じ月どうしで比べます。</li>
+      <li><strong>帳簿と実物を合わせる：</strong>帳簿の在庫が実際より多いと、回転期間も利益も実態とずれます。</li>
+    </ul>
+    <p class="note">出典：<a href="https://www.mof.go.jp/pri/reference/ssc/results/calculation.htm" rel="noopener">財務総合政策研究所 法人企業統計における財務営業比率の算式</a></p>
+
+    <div class="inline-cta">
+      <p>決算書や試算表から在庫の回転期間を計算し、資金繰りへの影響を一緒に整理します。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a></div>
+    </div>
+
+    <h2 id="s3">適正在庫の考え方</h2>
+    <p>J-Net21は、適正在庫を「売る機会を逃さないこと」と「在庫にかかる費用」が釣り合うところで決まるものとしています。年間の平均的な目安は次の式で出せます。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <tbody>
+          <tr class="total"><th scope="row">年間平均の適正在庫</th><td>年間の販売高の予想 ÷ 年間の予定商品回転率</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>たとえば年間の販売予想が6,000万円で、年12回転を目標にするなら、平均在庫の目安は500万円です。ただしこれは平均の目安です。実際は品目ごとに、季節の波や「安全在庫」（予測や発注のずれがあっても品切れしないための量）を考えて決めます。</p>
+    <p>製造業では、注文を受けてから納めるまでの期間と、作るのにかかる期間（生産リードタイム）が基本になります。J-Net21は、生産リードタイムを短くすることが在庫を減らす一番の方法としています。</p>
+    <p class="note">出典：<a href="https://j-net21.smrj.go.jp/startup/manual/list9/9-1-9.html" rel="noopener">J-Net21 小売業の在庫費用削減策</a>、<a href="https://j-net21.smrj.go.jp/solution/qa/procurement/Q0277.html" rel="noopener">J-Net21 現場での在庫管理の方法と適正な在庫量の考え方</a></p>
+
+    <h2 id="s4">品目別に見直す（ABC分析）</h2>
+    <p>会社全体の回転期間が同じでも、よく売れる品目と動かない品目が混ざっています。ABC分析で品目ごとに見ます。</p>
+    <ol>
+      <li>品目（多ければ商品群）ごとに、一定期間の売上を出す</li>
+      <li>売上の大きい順に並べ、全体に占める割合と、上から足した累計の割合を書く</li>
+      <li>累計の割合でA・B・Cに分ける（J-Net21の例では、50%までをA、50%超80%までをB、残りをC）</li>
+      <li>在庫の金額でも同じように順位を付け、売上の順位と比べる</li>
+    </ol>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">ランク</th><th scope="col">管理の考え方</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">A（売上の柱）</th><td>品切れを防ぐことを優先。こまめに発注し、補充を切らさない</td></tr>
+          <tr><th scope="row">B</th><td>売上に見合った量を、定期的な発注で保つ</td></tr>
+          <tr><th scope="row">C</th><td>取り扱いの入れ替えを検討。死蔵しないよう、値下げして売り切る時期を決めておく</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>J-Net21は、売上のランクより在庫のランクが高い品目を過剰在庫の候補としています。売上がCなのに在庫がAやB、売上がないのに在庫がある品目は、処分を考える目安です。意図して多めに持っている品目は除きます。</p>
+    <p>品目ごとに「在庫 ÷ その品目の月の売上」を出せば、品目別の回転期間も分かります。品目ごとの利益の見方は<a href="{{root}}column/arari-ritsu.html">粗利率の記事</a>も参考にしてください。</p>
+    <p class="note">出典：<a href="https://j-net21.smrj.go.jp/startup/manual/list9/9-1-11.html" rel="noopener">J-Net21 小売店のABC分析表</a>、<a href="https://j-net21.smrj.go.jp/startup/manual/list9/9-1-9.html" rel="noopener">J-Net21 小売業の在庫費用削減策</a></p>
+
+    <h2 id="s5">長く動かない在庫の扱い</h2>
+    <p>一定期間出荷がない在庫は、持ち続けるほど保管費がかかり、価値も下がります。J-Net21では次の流れが紹介されています。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">手順</th><th scope="col">内容</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1. 洗い出す</th><td>棚卸で帳簿と現物を照合し、出荷実績と突き合わせる。出荷のない品目に印を付け、次の棚卸でも動かなければ区別する</td></tr>
+          <tr><th scope="row">2. 集める</th><td>各拠点の動かない在庫を1か所にまとめて管理する</td></tr>
+          <tr><th scope="row">3. 換金を試す</th><td>値下げ、別の販路、訳あり品などで売る。ほかの商品の販売に響かない範囲で行う</td></tr>
+          <tr><th scope="row">4. 処分のルールを作る</th><td>換金できないものは期限を決めて段階的に減らす。廃棄の費用とこれからの保管費を比べて判断する</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>粗利が取れなくても、早めに売れば資金を回収でき、今後の保管費も減ります。特定の取引先向けの資材を外部に売ると信用問題になることもあるため、売り先は慎重に選びます。</p>
+    <p>値下げや廃棄をすると、決算の利益にも響きます。評価損や廃棄損の税務の扱いは<a href="{{root}}column/kimatsu-tanaoroshi.html">期末の棚卸の記事</a>をご覧ください。在庫を減らして戻ってきた資金の使い道は、<a href="{{root}}column/shikinguri-hyou.html">資金繰り表</a>で月ごとに確かめておくと安心です。</p>
+    <p class="note">出典：<a href="https://j-net21.smrj.go.jp/qa/productivity/Q0272.html" rel="noopener">J-Net21 不動在庫（停滞在庫）の対処方法と回避策</a>、<a href="https://j-net21.smrj.go.jp/solution/qa/procurement/Q0276.html" rel="noopener">J-Net21 長期間倉庫に残っている材料</a>、<a href="https://j-net21.smrj.go.jp/startup/manual/list9/9-1-9.html" rel="noopener">J-Net21 小売業の在庫費用削減策</a></p>
+
+    <div class="inline-cta">
+      <p>オンラインで30分、無料でご相談いただけます。全国どこからでもご利用いただけます。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a><a class="btn ghost" href="{{root}}tool/checksheet.html">無料チェックシート</a></div>
+    </div>
+
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq">
+      <details><summary>在庫は何か月分持てば適正ですか？</summary><p>業種や商売の形で大きく違うため、一律の目安はありません。年間の販売予想を目標の回転率で割った平均の目安を出し、品目ごとに季節の波や安全在庫を考えて決めます。まずは自社の前の期と比べて長くなっていないかを確かめます。</p></details>
+      <details><summary>在庫を減らせば減らすほどよいのですか？</summary><p>そうとは限りません。減らしすぎると欠品で売る機会を逃します。J-Net21も、在庫の持ち方は会社の方針によるもので、減らすことが一概によいとは言えないとしています。</p></details>
+      <details><summary>回転期間は売上で割るのと売上原価で割るのと、どちらがよいですか？</summary><p>どちらの方法もあります。大切なのは毎回同じ方法にそろえることです。財務省の法人企業統計は、期首と期末の平均の在庫を月商で割っています。</p></details>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"在庫は何か月分持てば適正ですか？","acceptedAnswer":{"@type":"Answer","text":"業種や商売の形で大きく違うため、一律の目安はありません。年間の販売予想を目標の回転率で割った平均の目安を出し、品目ごとに季節の波や安全在庫を考えて決めます。まずは自社の前の期と比べて長くなっていないかを確かめます。"}},{"@type":"Question","name":"在庫を減らせば減らすほどよいのですか？","acceptedAnswer":{"@type":"Answer","text":"そうとは限りません。減らしすぎると欠品で売る機会を逃します。J-Net21も、在庫の持ち方は会社の方針によるもので、減らすことが一概によいとは言えないとしています。"}},{"@type":"Question","name":"回転期間は売上で割るのと売上原価で割るのと、どちらがよいですか？","acceptedAnswer":{"@type":"Answer","text":"どちらの方法もあります。大切なのは毎回同じ方法にそろえることです。財務省の法人企業統計は、期首と期末の平均の在庫を月商で割っています。"}}]}</script>
+
+    {{line_cta}}
+
+    <aside class="author">
+      <img class="rep-photo small" src="{{root}}assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">
+      <div>
+        <p class="eyebrow">この記事を書いた人</p>
+        <p><b>五十嵐 大輔</b>（株式会社DSK 代表取締役）</p>
+        <p class="note">AFP（日本FP協会認定）、相続診断士、がんファイナンスアドバイザー、証券外務員二種。2012年の設立以来、3,000名以上のお金の相談を受けてきました。</p>
+        <p class="note"><a href="{{root}}profile.html">プロフィールを見る</a></p>
+      </div>
+    </aside>
+
+    <p class="note">この記事は一般的な情報をまとめたもので、個別の判断を行うものではありません。在庫の適正な水準は業種や取引の形で違います。計算例は説明のための仮の数字です。内容は2026年12月時点のものです。</p>
+  </article>
+</main>
