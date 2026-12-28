@@ -28,6 +28,7 @@ const cover = [
   h("ご注意"),
   note("このひな形は一般的な書き方の例です。定款や機関設計、株主構成によって書き方は変わります。議事録の作成や登記は司法書士、損金算入の時期や源泉徴収は顧問税理士にご確認のうえお使いください。株主総会議事録・取締役会議事録は、それぞれ10年間本店に備え置きます（会社法318条・371条）。内容は2026年12月時点のものです。"),
   note("解説記事：役員退職金の議事録の書き方（株式会社DSK コラム）　https://shacho.dsk-real.co.jp/column/yakuin-taishokukin-gijiroku.html"),
+  new Paragraph({ spacing: { before: 240, after: 80 }, border: { top: { style: BorderStyle.SINGLE, size: 6, color: "E26A2C", space: 6 }, bottom: { style: BorderStyle.SINGLE, size: 6, color: "E26A2C", space: 6 } }, children: [new TextRun({ text: "退任の時期、決議の日、支給の時期を1枚の表に並べ、決算と資金繰りに合うかを一緒に確認します。初回はオンライン30分・無料です。　無料相談のご予約 → ", font: "Yu Gothic", size: 19, color: "333333" }), new ExternalHyperlink({ link: "https://shacho.dsk-real.co.jp/yoyaku.html?utm_source=hinagata&utm_medium=gijiroku-p1", children: [new TextRun({ text: "shacho.dsk-real.co.jp/yoyaku.html", font: "Yu Gothic", size: 19, color: "1D4F91", underline: {} })] })] }),
   br(),
 ];
 
