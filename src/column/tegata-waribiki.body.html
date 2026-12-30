@@ -1,0 +1,184 @@
+<!--
+title: 手形割引・でんさいの割引の仕組みと費用｜割引料の計算、買戻し、経理処理、手形廃止とサイト短縮｜株式会社DSK
+list: 手形割引・でんさいの割引：割引料の計算と買戻し、経理処理
+description: 受け取った手形やでんさいを期日前に現金にする「割引」の仕組みを整理しました。割引料を仮の数字で計算し、支払われなかったときの買戻し（遡求）、手形売却損・電子記録債権売却損の仕訳、約束手形の利用廃止と支払サイト60日に向けた政府の方針を、全銀協・中小機構・国税庁・公正取引委員会と中小企業庁の資料をもとに表でまとめました。
+updated: 2026-12-30
+-->
+<main>
+  <article class="article">
+    <p class="crumbs"><a href="{{root}}index.html">トップ</a> ／ コラム ／ 経営のお金</p>
+    <h1>手形割引・でんさいの割引の仕組みと費用：割引料の計算、買戻し、経理処理</h1>
+    <p class="meta"><span>公開：<time datetime="2026-12-30">2026年12月30日</time></span><span>執筆：五十嵐 大輔（AFP）</span></p>
+
+    <div class="callout">
+      <p><strong>この記事の要点</strong></p>
+      <ul>
+        <li>割引は、受け取った手形やでんさいを期日前に金融機関に渡し、期日までの利息にあたる割引料を差し引いた額を受け取る方法です。借入の一形態とされています。</li>
+        <li>割引料は「額面 × 割引率 × 期日までの日数」で決まります。期日が先の手形ほど費用は大きくなります。支払われなかったときは、割引を受けた会社が買戻しを求められる点に注意が必要です。</li>
+        <li>政府は約束手形の利用廃止とサイト60日以内を求めています。割引に頼る資金繰りは、早めに入金の形を見直しておくと安心です。</li>
+      </ul>
+    </div>
+
+    <p>取引先から受け取った手形やでんさいは、支払期日まで現金になりません。期日前にお金が必要なときに使われてきたのが「割引」です。</p>
+    <p>この記事では、割引の仕組み、費用の計算、支払われなかったときの扱い、経理処理を順に整理します。でんさいの始め方は<a href="{{root}}column/densai-tegata.html">でんさいの仕組みと始め方の記事</a>で解説しています。</p>
+
+    <nav class="toc" aria-label="目次">
+      <strong>この記事で分かること</strong>
+      <ol>
+        <li><a href="#s1">割引とは：期日前に現金にする仕組み</a></li>
+        <li><a href="#s2">割引料の計算（仮の数字）</a></li>
+        <li><a href="#s3">支払われなかったときの買戻し（遡求）</a></li>
+        <li><a href="#s4">経理処理の基本</a></li>
+        <li><a href="#s5">約束手形の利用廃止とサイト短縮の流れ</a></li>
+        <li><a href="#s6">割引に頼る資金繰りを見直す</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="s1">割引とは：期日前に現金にする仕組み</h2>
+    <p>全国銀行協会は、手形の割引を「期日までの利息相当額を差し引いた額で銀行に手形を買い取ってもらうこと」と説明し、融資の一形態としています。</p>
+    <div class="table-scroll">
+      <table class="ledger compare">
+        <thead><tr><th scope="col"></th><th scope="col">紙の手形の割引</th><th scope="col">でんさいの割引</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">渡すもの</th><td>手形の現物（裏書して渡す）</td><td>電子の記録（譲渡記録で渡す）</td></tr>
+          <tr><th scope="row">受け取る額</th><td>額面から割引料を引いた額</td><td>額面から割引料を引いた額</td></tr>
+          <tr><th scope="row">一部だけ使う</th><td>1枚の手形は分けられない</td><td>必要な額だけ分割して割引できる</td></tr>
+          <tr><th scope="row">支払われないとき</th><td>割引を受けた会社が責任を負う</td><td>譲渡した会社は原則として保証人になる</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>中小機構のJ-Net21では、金融機関があらかじめ「割引枠（極度額）」を決め、その枠から未決済の割引手形を引いた額が、いま割り引ける額になると説明しています。割り引ける残りの額を表で管理しておくことが勧められています。</p>
+    <p>振出人の信用が高い手形は、自社の信用や枠にかかわらず割引を受けやすいとされています。逆に言えば、振出人の信用によって割引の可否や条件が変わります。</p>
+    <p class="note">金融機関によっては、自行で受け取ったでんさいに限って割引を扱う場合があります。出典：<a href="https://www.zenginkyo.or.jp/article/tag-e/4308/" rel="noopener">全国銀行協会 小切手・手形</a>、<a href="https://j-net21.smrj.go.jp/startup/manual/list8/8-3-9.html" rel="noopener">J-Net21 資金繰り改善法（応用編）</a>、<a href="https://www.densai.net/about/" rel="noopener">でんさいネット でんさいとは</a></p>
+
+    <h2 id="s2">割引料の計算（仮の数字）</h2>
+    <p>割引料は、期日までの利息にあたるお金です。基本の考え方は次のとおりです。</p>
+    <p><b>割引料 ＝ 額面 × 割引率（年） × 割引日から期日までの日数 ÷ 365</b></p>
+    <p>額面100万円、割引率を年2.0%と仮に置いて、期日までの日数で比べます。数字はすべて説明用の仮のものです。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">期日までの日数</th><th scope="col">割引料（仮）</th><th scope="col">受け取る額（仮）</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">30日</th><td class="n">約1,643円</td><td class="n">約998,357円</td></tr>
+          <tr><th scope="row">60日</th><td class="n">約3,287円</td><td class="n">約996,713円</td></tr>
+          <tr><th scope="row">90日</th><td class="n">約4,931円</td><td class="n">約995,069円</td></tr>
+          <tr><th scope="row">120日</th><td class="n">約6,575円</td><td class="n">約993,425円</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>期日が先になるほど、割引料は日数に比例して増えます。実際の割引率は、振出人の信用、自社の信用、金融機関によって変わります。日数の数え方や最低割引料も金融機関ごとに違うため、明細で確かめます。</p>
+    <p>割引料とは別に、1件ごとの手数料がかかる場合があります。手数料を含めた費用を年率に直すと、ほかの方法と比べやすくなります。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <tbody>
+          <tr><th scope="row">割引料（60日、仮）</th><td class="n">3,287円</td></tr>
+          <tr><th scope="row">手数料（仮）</th><td class="n">880円</td></tr>
+          <tr class="total"><th scope="row">実質の年率（仮）</th><td class="n">4,167円 ÷ 100万円 × 365 ÷ 60 ≒ 2.5%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>消費税では、手形の割引料は非課税、割引料とは別に受け取る手数料は課税とする国税庁の質疑応答があります。明細で割引料と手数料が分かれているかを見ておくと、経理のときに迷いません。</p>
+    <p>なお、中小企業庁の検討会の報告書（2021年）は、割引料は期限の利益を受ける振出人が負担すべきものと考えられる一方、実際には受け取る側が負担していることが多いと整理しています。</p>
+    <p class="note">出典：<a href="https://www.nta.go.jp/law/shitsugi/shohi/06/01.htm" rel="noopener">国税庁 質疑応答事例 手形の買取り等に対する課税関係</a>、<a href="https://www.chusho.meti.go.jp/koukai/kenkyukai/shiharaikaizen/2021/210219shiharaikaizen03.pdf" rel="noopener">中小企業庁 約束手形をはじめとする支払条件の改善に向けた検討会 報告書（骨子）</a></p>
+
+    <div class="inline-cta">
+      <p>割引料を年率に直して、借入やほかの方法と比べる計算を一緒に行います。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a></div>
+    </div>
+
+    <h2 id="s3">支払われなかったときの買戻し（遡求）</h2>
+    <p>割引は、手形やでんさいを渡したら終わり、ではありません。振出人や債務者が期日に払えなかったとき、割引を受けた会社に責任が戻ってきます。これを遡求（そきゅう）といいます。</p>
+    <div class="table-scroll">
+      <table class="ledger compare">
+        <thead><tr><th scope="col"></th><th scope="col">紙の手形</th><th scope="col">でんさい</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">支払われない状態</th><td>不渡り</td><td>支払不能</td></tr>
+          <tr><th scope="row">割引を受けた会社の責任</th><td>手形法上の遡求の対象になる。金融機関との取り決めで買い戻しを求められる</td><td>譲渡した会社は原則として電子記録保証人になり、手形の保証人に似た責任を負う</td></tr>
+          <tr><th scope="row">払えなかった側への影響</th><td>6か月間に2回以上不渡りを出すと銀行取引停止処分（2年間）</td><td>6か月以内に2回の支払不能で取引停止処分（2年間）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>でんさいネットのQ&amp;Aでは、譲渡した会社が電子記録保証人として責任を負うこと、催告や検索の抗弁権がないことが示されています。金融機関の割引では、割引を受けた会社が買戻しの債務を負う取り決め（買戻し特約）が置かれる例も書かれています。</p>
+    <p>つまり、割引で受け取ったお金は、期日に無事に支払われるまでは「戻すかもしれないお金」です。取引先の業況が悪いと感じたら、割引の前に考える必要があります。取引先の倒産への備えは<a href="{{root}}column/torihikisaki-tousan.html">取引先が倒産したときの記事</a>で解説しています。</p>
+    <p class="note">出典：<a href="https://www.densai.net/pdf/FAQ_shiharai_funo.pdf" rel="noopener">でんさいネット でんさいの支払不能時の対応等に関するQ&amp;A</a>、<a href="https://www.zenginkyo.or.jp/article/tag-e/4308/" rel="noopener">全国銀行協会 小切手・手形</a>、<a href="https://www.nta.go.jp/law/shitsugi/shohi/06/01.htm" rel="noopener">国税庁 質疑応答事例</a>。買戻しの条件は金融機関との約定によって違います。</p>
+
+    <h2 id="s4">経理処理の基本</h2>
+    <p>中小企業庁の「中小企業の会計に関する指針」のパンフレットでは、手形の割引や裏書は金銭債権の譲渡にあたると整理されています。割引料は、譲渡（売却）による損として費用にします。</p>
+    <p>額面100万円を60日前に割り引き、割引料3,287円を差し引かれた場合の仕訳例です（仮の数字）。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">場面</th><th scope="col">借方</th><th scope="col">貸方</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">紙の手形を割引</th><td>当座預金 996,713円<br>手形売却損 3,287円</td><td>受取手形 1,000,000円</td></tr>
+          <tr><th scope="row">でんさいを割引</th><td>当座預金 996,713円<br>電子記録債権売却損 3,287円</td><td>電子記録債権 1,000,000円</td></tr>
+          <tr><th scope="row">別に手数料がある場合</th><td>支払手数料</td><td>当座預金</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>企業会計基準委員会の実務対応報告第27号では、でんさいのような電子記録債権は「電子記録債権」などの科目で表示し、現金と引き換えに譲渡したときは「電子記録債権売却損」を計上する例が示されています。</p>
+    <p>割り引いた手形のうち期日がまだ来ていない額は、決算書に注記します。中小機構の経営自己診断システムでも、「受取手形割引高」は通常、貸借対照表の枠外に書くものとされています。</p>
+    <ul>
+      <li><b>割引手形の残高</b>：期末に期日が来ていない額を把握し、注記する</li>
+      <li><b>消費税</b>：割引料は非課税、別建ての手数料は課税として区分する</li>
+      <li><b>科目の使い方</b>：会計ソフトや顧問の税理士の方針に合わせ、毎期同じ処理を続ける</li>
+    </ul>
+    <p class="note">出典：<a href="https://www.chusho.meti.go.jp/zaimu/kaikei/pamphlet/2010/download/Kaikei.pdf" rel="noopener">中小企業庁 中小企業の会計に関する指針 パンフレット</a>、<a href="https://www.asb-j.jp/jp/wp-content/uploads/sites/4/denshikiroku.pdf" rel="noopener">企業会計基準委員会 実務対応報告第27号</a>、<a href="https://k-sindan.smrj.go.jp/guide/detail" rel="noopener">中小機構 経営自己診断システム 決算書項目について</a>、<a href="https://www.nta.go.jp/law/shitsugi/shohi/06/01.htm" rel="noopener">国税庁 質疑応答事例</a>。具体的な処理は顧問の税理士にご確認ください。</p>
+
+    <h2 id="s5">約束手形の利用廃止とサイト短縮の流れ</h2>
+    <p>公正取引委員会と中小企業庁は2026年9月、約束手形の利用廃止を踏まえて、支払の適正化を事業者団体などに要請しました。資料に書かれている主な点です。</p>
+    <div class="table-scroll">
+      <table class="ledger">
+        <thead><tr><th scope="col">時期</th><th scope="col">内容</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">2024年11月</th><td>サイトが60日を超える手形・電子記録債権などを、下請法の指導の対象とする運用が始まる</td></tr>
+          <tr><th scope="row">2026年1月</th><td>取適法の施行。対象の取引では手形払が禁止され、受領から60日以内に満額の現金を得られない電子記録債権なども使えなくなる</td></tr>
+          <tr><th scope="row">2026年9月30日</th><td>多くの金融機関が手形・小切手の最終振出期限としている（要請資料による）</td></tr>
+          <tr><th scope="row">2027年3月31日</th><td>電子交換所での手形・小切手の交換を廃止</td></tr>
+          <tr><th scope="row">2027年4月1日</th><td>独占禁止法上の支払告示の施行。取適法の対象外の取引も含め、受領から60日以内の支払を求める</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>要請では、取適法の対象外の取引でもサイトを60日以内に短くし、現金払いを増やすよう求めています。金融機関には、サイト短縮に取り組む事業者の資金繰りの相談に応じるよう求めています。</p>
+    <p>受け取る側から見ると、手形やでんさいの割引で入金を早める場面は、今後少なくなっていく方向です。支払サイトそのものの考え方は<a href="{{root}}column/shiharai-site.html">支払サイトと資金繰りの記事</a>、取適法の詳しい内容は<a href="{{root}}column/toriteki-hou.html">取適法の記事</a>をご覧ください。</p>
+    <p class="note">出典：<a href="https://www.jftc.go.jp/yakusokutegata_yousei_kouhyou.pdf" rel="noopener">公正取引委員会 約束手形の利用廃止を踏まえたサプライチェーン全体での支払の適正化について（2026年9月2日）</a>、<a href="https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261202_youseibun.pdf" rel="noopener">公正取引委員会・経済産業大臣 要請文（2026年12月2日）</a>、<a href="https://www.meti.go.jp/press/2024/04/20240430002/20240430002.html" rel="noopener">経済産業省 2024年4月30日公表</a>。手形・小切手の取扱いは取引金融機関の案内でご確認ください。</p>
+
+    <h2 id="s6">割引に頼る資金繰りを見直す</h2>
+    <p>毎月のように割引で資金を回している場合は、次の点を確かめておくと、手形がなくなったあとの変化に備えやすくなります。</p>
+    <ol class="steps four">
+      <li><span class="ic-wrap">{{icon:doc}}</span><h3>残高を出す</h3><p>割引済みで期日が来ていない額と、取引先ごとの内訳を出します。</p></li>
+      <li><span class="ic-wrap">{{icon:yen}}</span><h3>費用を年率に</h3><p>割引料と手数料を合わせて、年率でいくらかを計算します。</p></li>
+      <li><span class="ic-wrap">{{icon:people}}</span><h3>入金条件を話す</h3><p>振込への切り替えや、サイトの短縮を取引先と話し合います。</p></li>
+      <li><span class="ic-wrap">{{icon:check}}</span><h3>ほかの手段と比べる</h3><p>短期の借入や当座貸越など、ほかの方法と費用を比べます。</p></li>
+    </ol>
+    <p>入金が振込に変わると、割引料がなくなる一方で、入金日が今までと変わることがあります。月ごとの入金と支払いを<a href="{{root}}column/shikinguri-hyou.html">資金繰り表</a>に落として確かめます。</p>
+    <p>売掛金を期日前に現金にする方法には、ファクタリングもあります。違いと注意点は<a href="{{root}}column/factoring-chuui.html">ファクタリングの注意点の記事</a>、借入や出資を含めた全体の比較は<a href="{{root}}column/shikin-choutatsu.html">資金調達の方法一覧</a>で解説しています。</p>
+
+    <div class="inline-cta">
+      <p>オンラインで30分、無料でご相談いただけます。全国どこからでもご利用いただけます。</p>
+      <div class="btn-row"><a class="btn" href="{{root}}yoyaku.html">無料相談を予約する</a><a class="btn ghost" href="{{root}}tool/checksheet.html">無料チェックシート</a></div>
+    </div>
+
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq">
+      <details><summary>手形割引は借入になりますか？</summary><p>全国銀行協会や中小機構のJ-Net21では、手形の割引は融資（借入）の一形態と説明されています。会計では手形の譲渡として扱い、割り引いた手形のうち期日が来ていない額は決算書に注記します。</p></details>
+      <details><summary>割引料に消費税はかかりますか？</summary><p>国税庁の質疑応答事例では、手形の割引料は非課税、割引料とは別に受け取る手数料は課税とされています。明細で割引料と手数料を分けて確かめてください。</p></details>
+      <details><summary>割り引いた手形が不渡りになったらどうなりますか？</summary><p>割引を受けた会社に責任が戻り、金融機関から買戻しを求められます。でんさいでも、譲渡した会社は原則として電子記録保証人となり責任を負います。具体的な条件は金融機関との約定で確認してください。</p></details>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"手形割引は借入になりますか？","acceptedAnswer":{"@type":"Answer","text":"全国銀行協会や中小機構のJ-Net21では、手形の割引は融資（借入）の一形態と説明されています。会計では手形の譲渡として扱い、割り引いた手形のうち期日が来ていない額は決算書に注記します。"}},{"@type":"Question","name":"割引料に消費税はかかりますか？","acceptedAnswer":{"@type":"Answer","text":"国税庁の質疑応答事例では、手形の割引料は非課税、割引料とは別に受け取る手数料は課税とされています。明細で割引料と手数料を分けて確かめてください。"}},{"@type":"Question","name":"割り引いた手形が不渡りになったらどうなりますか？","acceptedAnswer":{"@type":"Answer","text":"割引を受けた会社に責任が戻り、金融機関から買戻しを求められます。でんさいでも、譲渡した会社は原則として電子記録保証人となり責任を負います。具体的な条件は金融機関との約定で確認してください。"}}]}</script>
+
+    {{line_cta}}
+
+    <aside class="author">
+      <img class="rep-photo small" src="{{root}}assets/img/daihyo-sq.jpg" alt="五十嵐 大輔" width="72" height="72" loading="lazy">
+      <div>
+        <p class="eyebrow">この記事を書いた人</p>
+        <p><b>五十嵐 大輔</b>（株式会社DSK 代表取締役）</p>
+        <p class="note">AFP（日本FP協会認定）、相続診断士、がんファイナンスアドバイザー、証券外務員二種。2012年の設立以来、3,000名以上のお金の相談を受けてきました。</p>
+        <p class="note"><a href="{{root}}profile.html">プロフィールを見る</a></p>
+      </div>
+    </aside>
+
+    <p class="note">この記事は一般的な情報をまとめたもので、個別の判断を行うものではありません。割引率、手数料、買戻しの条件は金融機関によって違い、制度や運用は変わることがあります。利用の前に取引金融機関や顧問の税理士にご確認ください。内容は2026年12月時点のものです。</p>
+  </article>
+</main>
